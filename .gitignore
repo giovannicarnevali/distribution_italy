@@ -4,3 +4,7 @@ __pycache__/
 .RData
 ~$*.docx
 .DS_Store
+.venv/
+.env
+.env.*
+!.env.example
