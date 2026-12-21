@@ -1,8 +1,26 @@
 # HANDOFF — stato corrente
 
+## 1. Versione corrente
+
+Per una revisione esterna partire dalla [guida al refereaggio](../REFEREE_GUIDE.md). Il riferimento è il ramo `main`. Il [pacchetto v27](../outputs/v26_20261221/Replica_Italia_v27.zip) contiene una replica autonoma delle verifiche. Le sezioni di archivio e i relativi prompt riguardano versioni precedenti.
+
+21 dicembre 2026. Bozza v27 REPLICA, PDF Word di 111 pagine. File `paper/working_paper_v27_REPLICA.docx` MD5 17e1877f6d2d5c13ca1f9cbc893e9deb e PDF MD5 c8170a543378bb5b32c063b783686fa6. §6bis.3 «Verifica ex post sui conti nazionali per branca, 1995-2024». Abstract IT, 65 osservazioni e 13 test su 24. [Dati e verifiche](../outputs/v26_20261221/README.md), [registro v26–v27](../outputs/v26_20261221/modifiche_v27.csv). Repliche di R, Johansen, Markov, Movimprese e Tabella 6bis.2 eseguite. Distinguere le definizioni storiche di I/K e q dalle serie correnti. Il bootstrap a otto variabili è un controllo del modello scartato.
+
+## Archivio v26
+
+21 dicembre 2026. Bozza v26 REVISIONE da vagliare, derivata dalla v25 conservata. PDF Word verificato di 112 pagine. MD5 di `paper/working_paper_v26_REVISIONE.docx` d8356dacee1fdb58eb1a89ca89f1ed0a e del PDF 0d658151530948a7e08d8ed0c5d8c327. §6bis.3 «Verifica ex post sui conti nazionali per branca, 1995-2024». Abstract IT, 65 osservazioni, 13 su 24 e coefficiente da +0,13 a −0,07. [Modifiche e limiti](proposals/v26/README.md). Le cifre nelle note storiche valgono per la versione indicata.
+
+## Archivio v25
+
+21 dicembre 2026. L’autore ha confermato come riferimento `paper/working_paper_v25_PROSA.docx`, MD5 `1a3bf32887f3716144dfd7f5559c0da9`, 114 pagine nei metadati Word, 614 paragrafi, 26 tabelle, 11 figure. §6bis.3 «Verifica ex post sui conti nazionali per branca, 1995-2024». Abstract IT, 65 osservazioni e 13 test su 24. Nessun PDF v25 convalidato.
+
+Ripartire da [audit e pendenti v25](proposals/v25/REVIEW.md). HC0 confermato per il testo. Il commit di replica v25 resta da identificare. Le proposte non sono applicate. Le indicazioni di versione e i prompt v24i sotto sono storici.
+
+# Archivio v24i
+
 Aggiornato: 11 novembre 2026 (v24i: due residui ChatGPT — §8.1 richiamo al DiD sostituito dal confronto per branca, §6.3.1 rinvio §6bis.6→§6bis.5. v24h: tolte le 6 menzioni residue del DiD fra i metodi — abstract IT/EN, §5.7, nota metodologica. v24g: rilettura mirata Kimi sulla v24f — 10 rilievi applicati — e passata del separatore decimale (548 conversioni, 115 esclusioni documentate). v24f: §8.6.1 dichiara algoritmo/avvio delle due soluzioni SCM e l'invarianza delle conclusioni inferenziali, su richiesta Kimi. v24e: review Kimi sulla v24c con replica indipendente della Tabella 6bis.1 al decimo di punto; SCM originale vs replica dichiarati; telecom 1,9→0,8 datati. v24d: quarto round ChatGPT, propagazione negli abstract e in Tabella 9.1, Torrini separato da Modiano-Onado in §6bis.5, finanza 36. v24c: terzo round ChatGPT sulla Tabella 6bis.1 — etichette 'surplus operativo lordo e reddito misto', saldo D39−D29 non attribuito con certezza alle rinnovabili, deflatori come indizio non prova, Torrini 'inapplicato non smentito'). Si legge dopo `CONTEXT.md`. Contiene solo ciò che cambia: versione, ultime modifiche, pendenti, prompt di apertura.
 
-## 1. Versione corrente
+## 1. Versione precedente
 
 | | |
 |---|---|

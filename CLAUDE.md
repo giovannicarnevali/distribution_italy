@@ -1,5 +1,7 @@
 # CLAUDE.md — distribution_italy
 
+Se l’autore chiede un refereaggio, opera come revisore esterno e segui [REFEREE_GUIDE.md](REFEREE_GUIDE.md). In questa modalità consegna il rapporto senza modificare il paper. Il ruolo tecnico-editoriale qui sotto riguarda gli incarichi di redazione e replica.
+
 Working paper "Le lotte di classe in Italia. Fasi del declino italiano 1980–2024" di Giovanni Battista Carnevali.
 
 All'apertura leggi, in quest'ordine: `docs/CONTEXT.md` (tesi, risultati, decisioni chiuse), `docs/HANDOFF.md` (versione corrente, pendenti), `docs/COLLABORATION.md` (ruoli e triage). Il tuo ruolo è tecnico-editoriale: calcoli, dati, editing del DOCX, triage delle review esterne, aggiornamento dei file in `docs/`. Le decisioni teoriche e il filtro critico sono dell'autore; le correzioni fondate si applicano senza chiedere conferma passo per passo; nessuna citazione viene aggiunta senza fonte verificata.

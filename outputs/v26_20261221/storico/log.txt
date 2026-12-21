@@ -1,0 +1,89 @@
+Dataset caricato: 65 righe, 17 colonne
+Range temporale: 1960 - 2024 
+
+==============================================================================
+TABELLA R.1 — ADF (urca::ur.df) + KPSS (urca::ur.kpss) [livelli e differenze]
+==============================================================================
+
+ r_main       | ADF lev:  -2.81 (cv5%= -2.89) | ADF diff:  -6.13 (cv5%= -2.89) | KPSS lev: 0.136 (cv5%=0.463) | KPSS diff: 0.070 (cv5%=0.463) | I(1)*
+ omega        | ADF lev:  -0.81 (cv5%= -2.89) | ADF diff:  -5.92 (cv5%= -2.89) | KPSS lev: 1.573 (cv5%=0.463) | KPSS diff: 0.107 (cv5%=0.463) | I(1)
+ log q        | ADF lev:  -2.48 (cv5%= -2.89) | ADF diff:  -2.18 (cv5%= -2.89) | KPSS lev: 1.539 (cv5%=0.463) | KPSS diff: 0.902 (cv5%=0.463) | incerto
+ IK           | ADF lev:   0.02 (cv5%= -2.89) | ADF diff:  -4.41 (cv5%= -2.89) | KPSS lev: 1.645 (cv5%=0.463) | KPSS diff: 0.135 (cv5%=0.463) | I(1)
+ CA_Y         | ADF lev:  -3.57 (cv5%= -2.89) | ADF diff:  -6.88 (cv5%= -2.89) | KPSS lev: 0.114 (cv5%=0.463) | KPSS diff: 0.039 (cv5%=0.463) | I(0)
+ log REER     | ADF lev:  -1.41 (cv5%= -2.93) | ADF diff:  -3.40 (cv5%= -2.93) | KPSS lev: 0.526 (cv5%=0.463) | KPSS diff: 0.270 (cv5%=0.463) | I(1)
+
+Nota: I(0) = ADF rigetta unit root + KPSS non rigetta stationary (entrambi al 5%)
+      I(1) = ADF non rigetta liv ma rigetta diff + KPSS rigetta liv ma non diff
+      I(1)* = ADF coerente con I(1) ma KPSS ambiguo
+
+==============================================================================
+TABELLA R.2 — Cointegrazione r e omega
+==============================================================================
+
+Sample: 65 osservazioni
+
+--- (a) Phillips-Ouliaris (urca::ca.po, demean='constant') ---
+
+  Pu test (residual-based):
+    statistic: 4.819, cv 5%: 33.713, cv 10%: 27.854
+    H0 (no cointegration): non rigetta -> NON cointegrate al 5%
+
+  Pz test (multivariate):
+    statistic: 12.446, cv 5%: 55.220, cv 10%: 47.588
+    H0 (no cointegration): non rigetta -> NON cointegrate al 5%
+
+--- (b) Johansen (urca::ca.jo, ecdet='const', K=2) ---
+
+  Trace test:
+    H0: rank=0 -> trace=21.95, cv5%=19.96, cv10%=17.85 -> rigetta
+    H0: rank<=1 -> trace=7.66, cv5%=9.24, cv10%=7.52 -> non rigetta
+
+  Maximum eigenvalue test:
+    H0: rank=0 -> max eigen=14.28, cv5%=15.67 -> non rigetta
+
+  CONCLUSIONE Johansen: rango di cointegrazione = 1
+
+--- (c) Sub-periodi (Phillips-Ouliaris Pu) ---
+  1960-1991 (n=32): Pu=0.82, cv5%=33.71 -> non cointegrate
+  1992-2024 (n=33): Pu=3.52, cv5%=33.71 -> non cointegrate
+
+==============================================================================
+TABELLA R.3 — Bai-Perron breakpoints (strucchange::breakpoints)
+==============================================================================
+
+
+  r_main       -> BIC seleziona 4 break: 1970, 1983, 2000, 2011
+  omega        -> BIC seleziona 4 break: 1970, 1983, 1997, 2008
+  IK           -> BIC seleziona 4 break: 1975, 1992, 2006, 2015
+  CA_Y         -> BIC seleziona 2 break: 1992, 2011
+  log q        -> BIC seleziona 4 break: 1971, 1982, 1991, 2011
+
+==============================================================================
+TABELLA R.4 — Δr ~ Δω con HAC errors (sandwich::NeweyWest)
+==============================================================================
+
+  Periodo 1992-2024 (n=32):
+    beta (OLS): -0.3048, SE OLS=0.0503, t=-6.07
+    beta (HAC): -0.3048, SE HAC=0.0753, t=-4.05, p=0.0003
+    R^2 = 0.5508
+
+    rho(Δr, Δω) = -0.7422
+
+  Campione completo 1961-2024 (n=64):
+    beta (OLS): -0.3449, SE OLS=0.0273, t=-12.64
+    beta (HAC): -0.3449, SE HAC=0.0372, t=-9.28, p=0.0000
+    R^2 = 0.7204
+
+    rho(Δr, Δω) = -0.8488
+
+==============================================================================
+Salvo risultati in r_results.csv
+==============================================================================
+
+File salvato: r_results.csv
+File salvato: r_unit_root_full.csv
+File salvato: r_breakpoints.csv
+
+============= FINE =============
+Pacchetti utilizzati: urca (Pfaff 2008), strucchange (Zeileis et al. 2002),
+                     sandwich (Zeileis 2004), tseries.

@@ -1,5 +1,14 @@
 # CONTEXT — conoscenza stabile del progetto
 
+## Aggiornamento v27 REPLICA, 21 dicembre 2026
+
+Per la v27 valgono le indicazioni di [HANDOFF §1](HANDOFF.md) e della [guida alla replica](../outputs/v26_20261221/README.md). Le note storiche successive registrano anche misure e giudizi superati.
+
+- B9 privato 2014–24 su PIL AMECO +6,29% nella somma Eurostat e +6,51% nel residuo AMECO. Con PIL Eurostat aggiornato +6,30%. Per il 1970–79 il raccordo OCSE rimane condizionale.
+- Goodwin usa gli occupati nella specificazione principale. Il periodo locale di circa 34 anni deriva dalla linearizzazione. Sylos Labini dà p=0,007 per le due pendenze congiunte e p=0,0502 per la variazione del solo coefficiente Ricardo.
+- I test HAC restano 13/24. La coincidenza Python/R riguarda le specificazioni allineate. Verificare separatamente q, I/K e copertura del REER nel CSV storico.
+- La cointegrazione resta incerta. Il bootstrap del sistema esteso scartato dà il primo mancato rifiuto al rango 2. Le classificazioni di Markov dipendono dagli avvii. Il 1993–94 compare nelle tre classificazioni principali.
+
 Da leggere per intero prima di qualunque intervento sul paper. Contiene ciò che non cambia da una sessione all'altra: tesi, struttura, risultati con i numeri, fonti, convenzioni, decisioni chiuse. Lo stato corrente e i pendenti sono in `HANDOFF.md`; i ruoli degli LLM in `COLLABORATION.md`.
 
 **Storia dei rami (9/11/2026).** Da giugno a novembre il paper ha vissuto in due rami non fusi: uno (luglio, chat parallela) con 44 correzioni meccaniche e un §6bis che usava Torrini come validazione esterna; l'altro (questa linea: v20 Kalecki/IRAP → v21 → v22 TFP/Cambridge) con §6bis riscritto su Callaway-Sant'Anna e quasi-rendite. Le review di ChatGPT e Kimi sulla v22 hanno fatto emergere i sintomi (citazioni mai corrette). La **v23** fonde i due rami: le correzioni di luglio sono state riapplicate dall'elenco, il §6bis è quello della linea v22. Le decisioni di luglio su Torrini/TFP ed Energia sono superate (vedi §8).

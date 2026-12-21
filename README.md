@@ -1,9 +1,15 @@
 # distribution_italy
 
 **Le lotte di classe in Italia. Fasi del declino italiano 1980–2024**
-Working paper di Giovanni Battista Carnevali. Versione corrente: **v24i_RENDITE** (11 novembre 2026, 106 pagine).
+Working paper di Giovanni Battista Carnevali. Versione corrente **v27 REPLICA**, 21 dicembre 2026, 111 pagine.
 
-Lettura econometrica del declino italiano come sequenza di regimi di conflitto distributivo (profit squeeze fordista 1970-79; restaurazione istituzionale post-Maastricht 1992-2007; finanziarizzazione ed export-led 2008-2024), in un quadro Marx-Goodwin-Sylos Labini-Aglietta-Godley-Graziani-Bellofiore. Dati AMECO 1960-2024, Eurostat NACE A64 1995-2024, OCSE EO/MSTI, World Bank. Metodi: PELT, Quandt-Andrews, Chow narrativi HAC + Holm-Bonferroni, Bai-Perron (strucchange e replica Python), Synthetic Control (con estensione alla Grecia), DiD staggered (TWFE + Callaway-Sant'Anna), cointegrazione/VECM, decomposizione di Kalecki, identità distributiva della TFP (Felipe-McCombie), equazione di produttività di Sylos Labini, composizione tecnologica dell'export (UN Comtrade, tassonomia di Lall).
+[Paper PDF](paper/working_paper_v27_REPLICA.pdf) · [Paper Word](paper/working_paper_v27_REPLICA.docx) · [Guida al refereaggio](REFEREE_GUIDE.md)
+
+[Excel con 34 fogli](outputs/v26_20261221/Italia_v27.xlsx) · [Archivio di replica ZIP](outputs/v26_20261221/Replica_Italia_v27.zip) · [Dati e programmi](outputs/v26_20261221/README.md)
+
+La cartella `outputs/v26_20261221` mantiene il nome assegnato all’avvio della revisione. Il manoscritto e il pacchetto aggiornati sono identificati dal suffisso v27.
+
+Lettura econometrica del declino italiano come sequenza di regimi di conflitto distributivo (profit squeeze fordista 1970-79; restaurazione istituzionale post-Maastricht 1992-2007; finanziarizzazione ed export-led 2008-2024), in un quadro Marx-Goodwin-Sylos Labini-Aglietta-Godley-Graziani-Bellofiore. Dati AMECO 1960-2024, Eurostat NACE A64 1995-2024, OCSE EO/MSTI, World Bank. Metodi: PELT, Quandt-Andrews, Chow narrativi HAC + Holm-Bonferroni, Bai-Perron (strucchange e replica Python), Synthetic Control (con estensione alla Grecia), cointegrazione/VECM, decomposizione di Kalecki, identità distributiva della TFP (Felipe-McCombie), equazione di produttività di Sylos Labini, composizione tecnologica dell'export (UN Comtrade, tassonomia di Lall).
 
 ## Struttura del repository
 
@@ -17,7 +23,8 @@ docs/
   SMONTAGGIO.md           tabella di smontaggio in 4 paper tematici e piano di revisione a pezzi (30 sedute)
   COLLABORATION.md        protocollo multi-LLM: ruoli, formato delle review, triage
 paper/
-  working_paper_v24i_RENDITE.docx / .pdf
+  working_paper_v27_REPLICA.docx / .pdf
+  working_paper_v24i*, working_paper_v25*, working_paper_v26* (versioni precedenti)
   archive/                          versioni precedenti (v22-v24h)
 data/
   README.md                         catalogo di ogni file: fonte, URL, data di download, uso nel paper
@@ -47,22 +54,17 @@ notebooks/
   Marx_Schumpeter_Italia_v12_robustness.ipynb   notebook finale (le versioni v2-v11 restano sul PC dell'autore)
 ```
 
-## Replicare
+## Replicare le verifiche della v27
+
+Usare una copia di lavoro separata e le [dipendenze e istruzioni](outputs/v26_20261221/README.md). Dal clone, con Python e R configurati, eseguire
 
 ```bash
-pip install pandas numpy scipy statsmodels requests
-python scripts/python/fetch_raw.py              # → data/raw/{ameco,oecd_eo,eurostat}/ (un file per dataset)
-python scripts/python/fetch_ameco_tfp.py        # → data/derived/derived/ameco_tfp.csv
-python scripts/python/tfp_identity.py           # → data/derived/tfp_identity_table.csv, lp_real_nominal.csv
-python scripts/python/sylos_table.py            # → data/derived/sylos_table.csv, sylos_means.csv
-python scripts/python/scm_greece.py data/derived/ameco_scm_panel.csv data/derived/scm_out   # ~3 min
-python scripts/python/bai_perron.py data/derived/bai_perron_series7.csv
-python scripts/python/fetch_comtrade.py <CHIAVE_COMTRADE> data/raw/comtrade/comtrade_sitc3_raw.csv   # poi un file per paese   # ~4 min, 174 chiamate
-python scripts/python/lall_classify.py "data/raw/comtrade/COMTRADE_X_SITC3_*.csv" data/derived/lall
-Rscript scripts/R/did_callaway_santanna.R       # dalla radice del repo; richiede did, lmtest, sandwich; legge data/derived/did_eurostat_REAL.csv
+python outputs/v26_20261221/esegui.py
 ```
 
-AMECO: vintage Autumn Forecast 2025 via `https://api.db.nomics.world/v22/series/AMECO/<CODICE>/ITA.1.0.0.0.<CODICE>`. Eurostat: `nama_10_a64` (GEO=IT, unit=CP_MEUR, na_item=D1,B1G). I risultati cross-software Python/R sono "sostanzialmente coincidenti, con differenze solo di arrotondamento".
+Dalla cartella estratta dello ZIP il comando equivalente è `python avvia.py`. I programmi rigenerano i CSV. Gli estratti sono inclusi per preservare le edizioni dei dati. Lo script R storico prevede l’installazione condizionale dei pacchetti mancanti.
+
+La verifica riguarda le revisioni empiriche documentate. I file simulati e il DiD sulle privatizzazioni, respinto in §6bis.4, restano fuori dai risultati. La [guida al refereaggio](REFEREE_GUIDE.md) distingue le verifiche riproducibili dai limiti ancora aperti.
 
 ## Convenzioni
 

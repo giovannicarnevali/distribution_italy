@@ -1,0 +1,27 @@
+
+== baseline: donors=['ESP', 'FRA', 'BEL', 'NLD', 'AUT', 'PRT', 'FIN']
+pesi: {'ESP': np.float64(0.438), 'FRA': np.float64(0.226), 'AUT': np.float64(0.275), 'FIN': np.float64(0.061)}
+gap medio post-1992 -3.528  gap 1998-2001 -5.431  RMSPE pre 1.096  ratio post/pre 3.43
+placebo in-space (RMSPE post/pre): {'ITA': np.float64(3.43), 'FRA': np.float64(1.56), 'ESP': np.float64(1.48), 'AUT': np.float64(0.92), 'BEL': np.float64(0.9), 'FIN': np.float64(0.85), 'NLD': np.float64(0.45), 'PRT': np.float64(0.31)}
+rank Italia 1/8  p one-sided 0.125
+leave-one-out: [('ESP', np.float64(-3.86)), ('FRA', np.float64(-3.3)), ('BEL', np.float64(-3.27)), ('NLD', np.float64(-3.41)), ('AUT', np.float64(-3.55)), ('PRT', np.float64(-3.56)), ('FIN', np.float64(-3.63))]
+
+== with_GRC: donors=['ESP', 'FRA', 'BEL', 'NLD', 'AUT', 'PRT', 'FIN', 'GRC']
+pesi: {'ESP': np.float64(0.426), 'PRT': np.float64(0.194), 'FIN': np.float64(0.221), 'GRC': np.float64(0.16)}
+gap medio post-1992 -2.478  gap 1998-2001 -4.706  RMSPE pre 1.641  ratio post/pre 1.71
+placebo in-space (RMSPE post/pre): {'ESP': np.float64(1.85), 'ITA': np.float64(1.71), 'FRA': np.float64(1.23), 'FIN': np.float64(0.96), 'BEL': np.float64(0.9), 'AUT': np.float64(0.79), 'GRC': np.float64(0.59), 'NLD': np.float64(0.51), 'PRT': np.float64(0.29)}
+rank Italia 2/9  p one-sided 0.222
+leave-one-out: [('ESP', np.float64(-3.09)), ('FRA', np.float64(-2.48)), ('BEL', np.float64(-2.48)), ('NLD', np.float64(-2.48)), ('AUT', np.float64(-2.5)), ('PRT', np.float64(-2.51)), ('FIN', np.float64(-3.25)), ('GRC', np.float64(-3.53))]
+                                                                0                                                  1
+spec                                                     baseline                                           with_GRC
+donors                                ESP FRA BEL NLD AUT PRT FIN                    ESP FRA BEL NLD AUT PRT FIN GRC
+weights         {'ESP': np.float64(0.438), 'FRA': np.float64(0...  {'ESP': np.float64(0.426), 'FRA': np.float64(0...
+gap_post1992                                               -3.528                                             -2.478
+gap_1998_2001                                              -5.431                                             -4.706
+rmspe_pre                                                   1.096                                              1.641
+ratio_post_pre                                               3.43                                               1.71
+rank_italy                                                      1                                                  2
+n_units                                                         8                                                  9
+p_one_sided                                                 0.125                                              0.222
+loo_min                                                     -3.86                                              -3.53
+loo_max                                                     -3.27                                              -2.48

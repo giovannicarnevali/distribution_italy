@@ -1,0 +1,46 @@
+=== ARDL bounds testing (PSS 2001) per log r ===
+Sample: 1965-2024, T=60
+
+Sample dopo NA: 59 osservazioni
+
+F-statistic ARDL bounds: 3.173
+
+Critical values PSS (2001) Table CI(iii), k=3, n=60:
+  Lower bound 10%: 2.37,  Upper bound 10%: 3.20
+  Lower bound 5%:  2.79,  Upper bound 5%:  3.67
+  Lower bound 1%:  3.65,  Upper bound 1%:  4.66
+
+=> Risultato INCONCLUDENTE al 5% (lower 5% < F < upper 5%)
+
+Coefficiente di error correction su log r (β): -0.0568
+Long-run coefficient on omega: -2.335
+Long-run coefficient on log_REER: -0.174
+Long-run coefficient on CA_Y: 10.793
+
+Sommario unrestricted:
+
+Call:
+lm(formula = d_log_r ~ L1_log_r + L1_omega + L1_log_REER + L1_CA_Y + 
+    d_omega + d_log_REER + d_CA_Y, data = df_c)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.096099 -0.009198  0.000767  0.015191  0.041133 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -0.027749   0.211753  -0.131  0.89626    
+L1_log_r    -0.056818   0.042380  -1.341  0.18597    
+L1_omega    -0.132660   0.074296  -1.786  0.08012 .  
+L1_log_REER -0.009887   0.040019  -0.247  0.80586    
+L1_CA_Y      0.613227   0.202263   3.032  0.00381 ** 
+d_omega     -4.037035   0.404954  -9.969 1.43e-13 ***
+d_log_REER   0.090382   0.085878   1.052  0.29756    
+d_CA_Y       0.472579   0.256286   1.844  0.07100 .  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.02461 on 51 degrees of freedom
+Multiple R-squared:  0.7784,	Adjusted R-squared:  0.7479 
+F-statistic: 25.59 on 7 and 51 DF,  p-value: 1.318e-14
+

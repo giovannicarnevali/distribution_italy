@@ -1,0 +1,112 @@
+"CODAT"	"DESC"	"REGTOT"	"ATTTOT"	"ISCTOT"	"CESTOT"	"VARTOT"	"REGSC"	"ATTSC"	"ISCSC"	"CESSC"	"VARSC"	"REGSP"	"ATTSP"	"ISCSP"	"CESSP"	"VARSP"	"REGDI"	"ATTDI"	"ISCDI"	"CESDI"	"VARDI"	"REGAF"	"ATTAF"	"ISCAF"	"CESAF"	"VARAF"	
+"A   "	"Agricoltura, silvicoltura pesca                             "	758953 	750408 	23690 	33906 	2913 	15984 	13679 	324 	350 	759 	62309 	60757 	2057 	1499 	542 	666200 	665375 	21171 	31677 	1261 	14460 	10597 	138 	380 	351
+"A 01"	"Coltivazioni agricole e produzione di prodotti animali, c.. "	735373 	727776 	22727 	32831 	2603 	14710 	12649 	294 	314 	693 	59002 	57669 	2002 	1388 	497 	649445 	648738 	20302 	30812 	1134 	12216 	8720 	129 	317 	279
+"A 02"	"Silvicoltura ed utilizzo di aree forestali                  "	11212 	10822 	558 	532 	120 	777 	670 	24 	21 	56 	1209 	1122 	35 	35 	6 	8350 	8277 	492 	451 	44 	876 	753 	7 	25 	14
+"A 03"	"Pesca e acquacoltura                                        "	12368 	11810 	405 	543 	190 	497 	360 	6 	15 	10 	2098 	1966 	20 	76 	39 	8405 	8360 	377 	414 	83 	1368 	1124 	2 	38 	58
+"B   "	"Estrazione di minerali da cave e miniere                    "	4398 	3273 	27 	153 	13 	2703 	1966 	18 	71 	20 	854 	636 	0 	37 	-11 	684 	588 	9 	44 	1 	157 	83 	0 	1 	3
+"B 05"	"Estrazione di carbone (esclusa torba)                       "	17 	9 	0 	1 	0 	11 	5 	0 	0 	0 	3 	2 	0 	1 	0 	2 	2 	0 	0 	0 	1 	0 	0 	0 	0
+"B 06"	"Estraz.di petrolio greggio e di gas naturale                "	65 	48 	0 	2 	-1 	49 	35 	0 	2 	0 	2 	1 	0 	0 	0 	11 	11 	0 	0 	-1 	3 	1 	0 	0 	0
+"B 07"	"Estrazione di minerali metalliferi                          "	52 	18 	0 	1 	-3 	32 	11 	0 	0 	-3 	13 	5 	0 	1 	0 	3 	0 	0 	0 	0 	4 	2 	0 	0 	0
+"B 08"	"Altre attività di estrazione di minerali da cave e miniere  "	4183 	3128 	20 	144 	12 	2555 	1867 	12 	65 	19 	830 	622 	0 	35 	-12 	655 	562 	8 	43 	2 	143 	77 	0 	1 	3
+"B 09"	"Attività dei servizi di supporto all'estrazione             "	81 	70 	7 	5 	5 	56 	48 	6 	4 	4 	6 	6 	0 	0 	1 	13 	13 	1 	1 	0 	6 	3 	0 	0 	0
+"C   "	"Attività manifatturiere                                     "	582512 	500901 	17465 	30855 	7915 	208001 	157365 	3437 	6261 	6020 	129666 	107762 	745 	4936 	-170 	234968 	229720 	13121 	19322 	1709 	9877 	6054 	162 	336 	356
+"C 10"	"Industrie alimentari                                        "	65842 	58036 	1486 	2783 	2116 	15706 	12149 	218 	319 	897 	19745 	17101 	112 	558 	367 	27786 	27099 	1135 	1818 	762 	2605 	1687 	21 	88 	90
+"C 11"	"Industria delle bevande                                     "	4160 	3412 	40 	127 	159 	2101 	1627 	17 	54 	90 	987 	855 	5 	27 	20 	728 	688 	17 	36 	36 	344 	242 	1 	10 	13
+"C 12"	"Industria del tabacco                                       "	84 	47 	0 	3 	0 	50 	30 	0 	2 	2 	7 	6 	0 	0 	-1 	1 	1 	0 	0 	0 	26 	10 	0 	1 	-1
+"C 13"	"Industrie tessili                                           "	19889 	16350 	596 	1191 	177 	7861 	5618 	80 	286 	141 	4534 	3578 	19 	192 	-11 	7231 	7022 	491 	706 	36 	263 	132 	6 	7 	11
+"C 14"	"Confezione di articoli di abbigliamento; confezione di ar.. "	55584 	46792 	3689 	4671 	702 	15891 	10530 	289 	530 	428 	8612 	6383 	51 	508 	2 	30354 	29542 	3339 	3603 	248 	727 	337 	10 	30 	24
+"C 15"	"Fabbricazione di articoli in pelle e simili                 "	25605 	21267 	1171 	1801 	359 	9121 	6525 	177 	284 	283 	5247 	3953 	28 	246 	-28 	11020 	10676 	961 	1266 	95 	217 	113 	5 	5 	9
+"C 16"	"Industria del legno e dei prodotti in legno e sughero (es.. "	39150 	35296 	716 	2106 	122 	7116 	5374 	127 	172 	213 	9812 	8349 	37 	338 	-63 	21760 	21303 	549 	1583 	-46 	462 	270 	3 	13 	18
+"C 17"	"Fabbricazione di carta e di prodotti di carta               "	5506 	4417 	95 	212 	50 	3249 	2480 	38 	103 	52 	1175 	936 	3 	38 	-7 	975 	939 	51 	67 	4 	107 	62 	3 	4 	1
+"C 18"	"Stampa e riproduzione di supporti registrati                "	21632 	18231 	512 	1086 	311 	7400 	5367 	97 	218 	221 	6233 	5194 	33 	249 	14 	7426 	7294 	371 	600 	66 	573 	376 	11 	19 	10
+"C 19"	"Fabbricazione di coke e prodotti derivanti dalla raffinaz.. "	553 	390 	3 	13 	2 	466 	331 	1 	10 	2 	50 	31 	0 	2 	1 	28 	25 	2 	1 	-1 	9 	3 	0 	0 	0
+"C 20"	"Fabbricazione di prodotti chimici                           "	7698 	6012 	110 	254 	153 	5487 	4175 	62 	129 	139 	1259 	975 	7 	44 	0 	867 	808 	41 	76 	10 	85 	54 	0 	5 	4
+"C 21"	"Fabbricazione di prodotti farmaceutici di base e di prepa.. "	972 	759 	2 	18 	24 	871 	689 	2 	13 	23 	63 	43 	0 	4 	1 	28 	23 	0 	1 	0 	10 	4 	0 	0 	0
+"C 22"	"Fabbricazione di articoli in gomma e materie plastiche      "	14366 	11834 	348 	638 	235 	8452 	6681 	143 	234 	227 	2980 	2395 	24 	130 	-30 	2713 	2627 	176 	265 	29 	221 	131 	5 	9 	9
+"C 23"	"Fabbricazione di altri prodotti della lavorazione di miner. "	29905 	24878 	501 	1292 	254 	11777 	8564 	118 	344 	231 	7244 	5944 	26 	217 	-19 	10358 	10070 	349 	717 	27 	526 	300 	8 	14 	15
+"C 24"	"Metallurgia                                                 "	4782 	3674 	77 	189 	55 	3124 	2289 	41 	92 	38 	954 	738 	1 	49 	5 	646 	620 	34 	47 	9 	58 	27 	1 	1 	3
+"C 25"	"Fabbricazione di prodotti in metallo (esclusi macchinari .. "	111242 	97763 	2775 	5444 	1184 	39287 	31381 	768 	1095 	1192 	26441 	22301 	153 	939 	-218 	44013 	43101 	1819 	3362 	144 	1501 	980 	35 	48 	66
+"C 26"	"Fabbricazione di computer e prodotti di elettronica e ott.. "	12773 	10154 	218 	598 	18 	7721 	5691 	125 	273 	71 	2079 	1627 	9 	124 	-30 	2781 	2726 	80 	198 	-24 	192 	110 	4 	3 	1
+"C 27"	"Fabbricazione di apparecchiature elettriche ed apparecchi.. "	15335 	12462 	301 	778 	77 	8519 	6460 	122 	314 	127 	2967 	2374 	18 	138 	-38 	3616 	3499 	156 	312 	-15 	233 	129 	5 	14 	3
+"C 28"	"Fabbricazione di macchinari ed apparecchiature nca          "	34635 	28781 	525 	1435 	211 	21219 	16743 	332 	669 	445 	5943 	4898 	21 	227 	-134 	7106 	6933 	167 	527 	-113 	367 	207 	5 	12 	13
+"C 29"	"Fabbricazione di autoveicoli, rimorchi e semirimorchi       "	4183 	3274 	98 	176 	49 	2629 	1955 	56 	93 	45 	741 	595 	3 	26 	-2 	737 	689 	38 	56 	3 	76 	35 	1 	1 	3
+"C 30"	"Fabbricazione di altri mezzi di trasporto                   "	7112 	5637 	163 	364 	88 	3786 	2668 	71 	147 	97 	1153 	917 	6 	45 	-20 	1971 	1922 	80 	165 	5 	202 	130 	6 	7 	6
+"C 31"	"Fabbricazione di mobili                                     "	27669 	22563 	635 	1371 	199 	10363 	7125 	154 	360 	233 	7683 	6238 	28 	302 	-67 	9339 	9053 	452 	702 	26 	284 	147 	1 	7 	7
+"C 32"	"Altre industrie manifatturiere                              "	42375 	39436 	1260 	2196 	306 	7156 	5554 	109 	274 	210 	9074 	8067 	62 	344 	-4 	25842 	25601 	1081 	1570 	87 	303 	214 	8 	8 	13
+"C 33"	"Riparazione, manutenzione ed installazione di macchine ed.. "	31460 	29436 	2144 	2109 	1064 	8649 	7359 	290 	246 	613 	4683 	4264 	99 	189 	92 	17642 	17459 	1732 	1644 	321 	486 	354 	23 	30 	38
+"D   "	"Fornitura di energia elettrica, gas, vapore e aria condiz.. "	11228 	10612 	466 	589 	698 	8052 	7528 	360 	491 	558 	912 	883 	9 	25 	48 	1739 	1724 	90 	65 	81 	525 	477 	7 	8 	11
+"D 35"	"Fornitura di energia elettrica, gas, vapore e aria condiz.. "	11228 	10612 	466 	589 	698 	8052 	7528 	360 	491 	558 	912 	883 	9 	25 	48 	1739 	1724 	90 	65 	81 	525 	477 	7 	8 	11
+"E   "	"Fornitura di acqua; reti fognarie, attività di gestione d.. "	11416 	9825 	157 	376 	393 	6137 	5135 	68 	140 	302 	1532 	1353 	5 	42 	9 	2343 	2293 	69 	153 	42 	1404 	1044 	15 	41 	40
+"E 36"	"Raccolta, trattamento e fornitura di acqua                  "	903 	755 	8 	21 	18 	443 	367 	2 	13 	13 	72 	62 	0 	2 	-2 	79 	76 	4 	3 	1 	309 	250 	2 	3 	6
+"E 37"	"Gestione delle reti fognarie                                "	1324 	1213 	13 	53 	49 	543 	476 	5 	14 	29 	288 	276 	0 	5 	5 	386 	382 	8 	30 	13 	107 	79 	0 	4 	2
+"E 38"	"Attività di raccolta, trattamento e smaltimento dei rifiu.. "	7995 	6841 	109 	252 	292 	4617 	3842 	46 	100 	215 	1055 	911 	3 	27 	7 	1623 	1588 	53 	103 	33 	700 	500 	7 	22 	37
+"E 39"	"Attività di risanamento e altri servizi di gestione dei r.. "	1194 	1016 	27 	50 	34 	534 	450 	15 	13 	45 	117 	104 	2 	8 	-1 	255 	247 	4 	17 	-5 	288 	215 	6 	12 	-5
+"F   "	"Costruzioni                                                 "	851696 	760867 	36497 	54465 	7920 	217161 	168894 	4983 	6109 	6381 	104117 	85169 	1072 	4589 	323 	498229 	488169 	30017 	42593 	628 	32189 	18635 	425 	1174 	588
+"F 41"	"Costruzione di edifici                                      "	321265 	261263 	7025 	15977 	3149 	147606 	112996 	2470 	4281 	3035 	49829 	39177 	271 	2176 	-15 	99980 	96287 	4093 	8664 	-135 	23850 	12803 	191 	856 	264
+"F 42"	"Ingegneria civile                                           "	13103 	10736 	362 	635 	351 	6457 	5110 	183 	184 	266 	1531 	1238 	4 	63 	17 	3203 	3078 	125 	283 	4 	1912 	1310 	50 	105 	64
+"F 43"	"Lavori di costruzione specializzati                         "	517328 	488868 	29110 	37853 	4420 	63098 	50788 	2330 	1644 	3080 	52757 	44754 	797 	2350 	321 	395046 	388804 	25799 	33646 	759 	6427 	4522 	184 	213 	260
+"G   "	"Commercio all'ingrosso e al dettaglio; riparazione di aut.. "	1551851 	1412192 	71901 	102657 	33868 	303475 	230345 	6437 	10012 	14598 	255411 	212342 	2248 	12428 	3612 	982102 	961801 	63028 	79888 	15241 	10863 	7704 	188 	329 	417
+"G 45"	"Commercio all'ingrosso e al dettaglio e riparazione di au.. "	164445 	150640 	6138 	8047 	3380 	36035 	28431 	791 	939 	1851 	37262 	32687 	272 	1308 	289 	90307 	88890 	5060 	5774 	1165 	841 	632 	15 	26 	75
+"G 46"	"Commercio all'ingrosso (escluso quello di autoveicoli e d.. "	513462 	450982 	23308 	33417 	9691 	158203 	119027 	3402 	5292 	6143 	71009 	56142 	629 	3606 	756 	278988 	272377 	19217 	24364 	2657 	5262 	3436 	60 	155 	135
+"G 47"	"Commercio al dettaglio (escluso quello di autoveicoli e d.. "	873944 	810570 	42455 	61193 	20797 	109237 	82887 	2244 	3781 	6604 	147140 	123513 	1347 	7514 	2567 	612807 	600534 	38751 	49750 	11419 	4760 	3636 	113 	148 	207
+"H   "	"Trasporto e magazzinaggio                                   "	171176 	152066 	3124 	9104 	4640 	37688 	30045 	449 	1078 	2142 	22383 	18826 	94 	886 	210 	95453 	92785 	2321 	6463 	1370 	15652 	10410 	260 	677 	918
+"H 49"	"Trasporto terrestre e mediante condotte                     "	132663 	120678 	1721 	6920 	3009 	22758 	18152 	158 	603 	1399 	18214 	15348 	53 	685 	107 	84967 	82509 	1466 	5393 	1077 	6724 	4669 	44 	239 	426
+"H 50"	"Trasporto marittimo e per vie d'acqua                       "	2500 	2101 	87 	81 	65 	936 	632 	9 	30 	24 	321 	270 	2 	11 	10 	1108 	1096 	74 	37 	25 	135 	103 	2 	3 	6
+"H 51"	"Trasporto aereo                                             "	337 	210 	2 	16 	6 	277 	170 	2 	13 	4 	19 	12 	0 	1 	1 	17 	14 	0 	1 	0 	24 	14 	0 	1 	1
+"H 52"	"Magazzinaggio e attività di supporto ai trasporti           "	31303 	25061 	1088 	1634 	1276 	12699 	10258 	257 	394 	611 	3279 	2722 	29 	126 	60 	6774 	6609 	593 	691 	129 	8551 	5472 	209 	423 	476
+"H 53"	"Servizi postali e attività di corriere                      "	4373 	4016 	226 	453 	284 	1018 	833 	23 	38 	104 	550 	474 	10 	63 	32 	2587 	2557 	188 	341 	139 	218 	152 	5 	11 	9
+"I   "	"Attività dei servizi alloggio e ristorazione                "	426978 	372912 	17729 	29321 	20476 	81931 	64241 	1744 	2274 	7723 	150368 	120068 	1659 	7863 	3991 	188760 	183803 	14113 	18966 	8413 	5919 	4800 	213 	218 	349
+"I 55"	"Alloggio                                                    "	51560 	46529 	1443 	2060 	2524 	17169 	14411 	206 	380 	1353 	15791 	14036 	104 	414 	224 	17394 	17044 	1096 	1225 	890 	1206 	1038 	37 	41 	57
+"I 56"	"Attività dei servizi di ristorazione                        "	375418 	326383 	16286 	27261 	17952 	64762 	49830 	1538 	1894 	6370 	134577 	106032 	1555 	7449 	3767 	171366 	166759 	13017 	17741 	7523 	4713 	3762 	176 	177 	292
+"J   "	"Servizi di informazione e comunicazione                     "	131376 	115434 	7096 	8439 	3378 	61762 	50334 	2327 	2213 	2834 	22367 	19616 	303 	1254 	124 	40726 	40316 	4286 	4747 	240 	6521 	5168 	180 	225 	180
+"J 58"	"Attività editoriali                                         "	12711 	9980 	323 	683 	275 	6901 	4890 	124 	281 	217 	1543 	1208 	13 	115 	13 	2682 	2618 	145 	237 	22 	1585 	1264 	41 	50 	23
+"J 59"	"Attività di produzione cinematografica, di video e di pro.. "	11955 	9849 	383 	593 	343 	5968 	4256 	91 	158 	269 	1622 	1377 	16 	97 	21 	3437 	3393 	247 	315 	22 	928 	823 	29 	23 	31
+"J 60"	"Attività di programmazione e trasmissione                   "	2440 	1944 	20 	81 	33 	1524 	1173 	4 	44 	29 	354 	295 	0 	17 	-1 	155 	145 	3 	8 	0 	407 	331 	13 	12 	5
+"J 61"	"Telecomunicazioni                                           "	11314 	10433 	676 	1062 	384 	3133 	2538 	169 	128 	303 	1144 	979 	25 	85 	5 	6896 	6800 	478 	844 	69 	141 	116 	4 	5 	7
+"J 62"	"Produzione di software, consulenza informatica e attività.. "	46375 	41447 	3004 	3161 	1272 	24504 	20691 	1132 	979 	1108 	6687 	5967 	158 	455 	69 	14112 	14039 	1684 	1675 	61 	1072 	750 	30 	52 	34
+"J 63"	"Attività dei servizi d'informazione e altri servizi infor.. "	46581 	41781 	2690 	2859 	1071 	19732 	16786 	807 	623 	908 	11017 	9790 	91 	485 	17 	13444 	13321 	1729 	1668 	66 	2388 	1884 	63 	83 	80
+"K   "	"Attività finanziarie e assicurative                         "	121954 	114244 	6947 	7745 	2423 	23248 	18353 	615 	874 	1318 	14523 	12534 	91 	715 	306 	82601 	82162 	6229 	6106 	768 	1582 	1195 	12 	50 	31
+"K 64"	"Attività di servizi finanziari (escluse le assicurazioni .. "	16407 	13041 	620 	625 	889 	13137 	10378 	534 	493 	806 	1780 	1441 	43 	79 	36 	405 	397 	33 	19 	16 	1085 	825 	10 	34 	31
+"K 65"	"Assicurazioni, riassicurazioni e fondi pensione (escluse .. "	929 	647 	11 	63 	1 	325 	194 	1 	18 	1 	383 	259 	0 	32 	-3 	151 	143 	9 	12 	3 	70 	51 	1 	1 	0
+"K 66"	"Attività ausiliarie dei servizi finanziari e delle attivi.. "	104618 	100556 	6316 	7057 	1533 	9786 	7781 	80 	363 	511 	12360 	10834 	48 	604 	273 	82045 	81622 	6187 	6075 	749 	427 	319 	1 	15 	0
+"L   "	"Attivita' immobiliari                                       "	284716 	247976 	4084 	9284 	6891 	153052 	126939 	1633 	4183 	4047 	97889 	89742 	565 	2839 	2051 	30072 	29360 	1863 	2162 	766 	3703 	1935 	23 	100 	27
+"L 68"	"Attivita' immobiliari                                       "	284716 	247976 	4084 	9284 	6891 	153052 	126939 	1633 	4183 	4047 	97889 	89742 	565 	2839 	2051 	30072 	29360 	1863 	2162 	766 	3703 	1935 	23 	100 	27
+"M   "	"Attività professionali, scientifiche e tecniche             "	198749 	176194 	10874 	13278 	4834 	91807 	76470 	3107 	3862 	3695 	30804 	27170 	670 	2097 	513 	62399 	61676 	6841 	6700 	286 	13739 	10878 	256 	619 	340
+"M 69"	"Attività legali e contabilità                               "	11423 	9883 	397 	513 	250 	6129 	5110 	88 	206 	202 	2555 	2244 	35 	134 	28 	1857 	1844 	260 	137 	17 	882 	685 	14 	36 	3
+"M 70"	"Attività di direzione aziendale e di consulenza gestional.. "	56273 	50008 	3123 	3669 	2160 	32265 	27798 	1241 	1463 	1620 	8392 	7720 	293 	595 	215 	9244 	9143 	1478 	1324 	133 	6372 	5347 	111 	287 	192
+"M 71"	"Attività degli studi di architettura e d'ingegneria; coll.. "	25764 	22544 	897 	1297 	425 	16548 	14045 	342 	666 	291 	4204 	3815 	27 	262 	24 	3204 	3167 	510 	281 	72 	1808 	1517 	18 	88 	38
+"M 72"	"Ricerca scientifica e sviluppo                              "	5196 	4556 	317 	242 	214 	3527 	3085 	257 	141 	169 	362 	324 	7 	34 	8 	179 	177 	27 	20 	5 	1128 	970 	26 	47 	32
+"M 73"	"Pubblicità e ricerche di mercato                            "	36518 	32056 	1852 	2885 	497 	14484 	11311 	359 	668 	497 	4998 	4279 	53 	355 	59 	15509 	15276 	1395 	1796 	-105 	1527 	1190 	45 	66 	46
+"M 74"	"Altre attività professionali, scientifiche e tecniche       "	63039 	56645 	4255 	4655 	1255 	18654 	14938 	817 	715 	896 	10111 	8618 	254 	711 	164 	32268 	31935 	3142 	3135 	167 	2006 	1154 	42 	94 	28
+"M 75"	"Servizi veterinari                                          "	536 	502 	33 	17 	33 	200 	183 	3 	3 	20 	182 	170 	1 	6 	15 	138 	134 	29 	7 	-3 	16 	15 	0 	1 	1
+"N   "	"Noleggio, agenzie di viaggio, servizi di supporto alle im.. "	183347 	166055 	14419 	12850 	6302 	51130 	41731 	1605 	1896 	3448 	24371 	21293 	399 	1448 	678 	90345 	89331 	11910 	8808 	1218 	17501 	13700 	505 	698 	958
+"N 77"	"Attività di noleggio e leasing operativo                    "	20829 	18091 	831 	1435 	869 	9585 	7711 	254 	370 	525 	3561 	2970 	34 	264 	117 	7202 	7025 	533 	787 	212 	481 	385 	10 	14 	15
+"N 78"	"Attività di ricerca, selezione, fornitura di personale      "	1101 	927 	23 	46 	28 	678 	567 	9 	22 	16 	185 	161 	1 	9 	4 	128 	126 	9 	13 	0 	110 	73 	4 	2 	8
+"N 79"	"Attività dei servizi delle agenzie di viaggio, dei tour o.. "	17875 	15439 	575 	971 	658 	7657 	5986 	111 	252 	353 	3860 	3369 	33 	232 	77 	5277 	5190 	403 	433 	177 	1081 	894 	28 	54 	51
+"N 80"	"Servizi di vigilanza e investigazione                       "	3685 	3041 	106 	171 	153 	1769 	1346 	30 	61 	111 	381 	308 	3 	13 	10 	1157 	1142 	69 	86 	17 	378 	245 	4 	11 	15
+"N 81"	"Attività di servizi per edifici e paesaggio                 "	68130 	63047 	5362 	4326 	1447 	9673 	8022 	332 	284 	686 	6757 	5863 	128 	363 	90 	43783 	43314 	4754 	3371 	324 	7917 	5848 	148 	308 	347
+"N 82"	"Attività di supporto per le funzioni d'ufficio e altri se.. "	71727 	65510 	7522 	5901 	3147 	21768 	18099 	869 	907 	1757 	9627 	8622 	200 	567 	380 	32798 	32534 	6142 	4118 	488 	7534 	6255 	311 	309 	522
+"O   "	"Amministrazione pubblica e difesa; assicurazione sociale .. "	147 	78 	6 	6 	10 	59 	25 	0 	2 	-1 	10 	9 	0 	1 	0 	2 	2 	1 	0 	0 	76 	42 	5 	3 	11
+"O 84"	"Amministrazione pubblica e difesa; assicurazione sociale .. "	147 	78 	6 	6 	10 	59 	25 	0 	2 	-1 	10 	9 	0 	1 	0 	2 	2 	1 	0 	0 	76 	42 	5 	3 	11
+"P   "	"Istruzione                                                  "	28460 	26061 	1127 	1293 	916 	8037 	6747 	220 	268 	487 	4747 	4375 	66 	246 	104 	6124 	6080 	488 	530 	130 	9552 	8859 	353 	249 	195
+"P 85"	"Istruzione                                                  "	28460 	26061 	1127 	1293 	916 	8037 	6747 	220 	268 	487 	4747 	4375 	66 	246 	104 	6124 	6080 	488 	530 	130 	9552 	8859 	353 	249 	195
+"Q   "	"Sanita' e assistenza sociale                                "	38810 	34360 	900 	1366 	1932 	13371 	11611 	151 	311 	936 	7438 	6742 	40 	247 	200 	3954 	3894 	406 	414 	172 	14047 	12113 	303 	394 	624
+"Q 86"	"Assistenza sanitaria                                        "	20370 	17955 	384 	605 	1013 	11094 	9624 	101 	249 	768 	5804 	5264 	22 	168 	127 	1586 	1560 	194 	131 	49 	1886 	1507 	67 	57 	69
+"Q 87"	"Servizi di assistenza sociale residenziale                  "	5668 	5197 	166 	182 	445 	1368 	1227 	21 	28 	111 	372 	328 	4 	14 	16 	796 	782 	66 	80 	58 	3132 	2860 	75 	60 	260
+"Q 88"	"Assistenza sociale non residenziale                         "	12772 	11208 	350 	579 	474 	909 	760 	29 	34 	57 	1262 	1150 	14 	65 	57 	1572 	1552 	146 	203 	65 	9029 	7746 	161 	277 	295
+"R   "	"Attività artistiche, sportive, di intrattenimento e diver.. "	71862 	62831 	3005 	4302 	2955 	23957 	18719 	480 	744 	1665 	12363 	10332 	95 	759 	364 	23229 	22846 	1491 	2333 	760 	12313 	10934 	939 	466 	166
+"R 90"	"Attività creative, artistiche e di intrattenimento          "	16620 	14078 	747 	1006 	238 	3986 	2750 	71 	154 	142 	2124 	1613 	18 	134 	29 	6801 	6697 	514 	595 	33 	3709 	3018 	144 	123 	34
+"R 91"	"Attività di biblioteche, archivi, musei ed altre attività.. "	1394 	1144 	37 	55 	28 	285 	220 	2 	7 	19 	131 	114 	1 	8 	-1 	116 	115 	10 	12 	-2 	862 	695 	24 	28 	12
+"R 92"	"Attività riguardanti le lotterie, le scommesse, le case d.. "	6314 	5732 	199 	445 	1058 	2698 	2275 	48 	78 	433 	1008 	875 	11 	83 	156 	2571 	2551 	138 	281 	471 	37 	31 	2 	3 	-2
+"R 93"	"Attività sportive, di intrattenimento e di divertimento     "	47534 	41877 	2022 	2796 	1631 	16988 	13474 	359 	505 	1071 	9100 	7730 	65 	534 	180 	13741 	13483 	829 	1445 	258 	7705 	7190 	769 	312 	122
+"S   "	"Altre attività di servizi                                   "	235243 	225396 	10750 	13615 	5420 	16642 	12841 	363 	562 	1131 	36048 	32303 	371 	1998 	802 	177531 	176359 	9756 	10926 	3127 	5022 	3893 	260 	129 	360
+"S 94"	"Attività di organizzazioni associative                      "	2164 	1955 	173 	48 	234 	81 	54 	0 	2 	5 	28 	26 	0 	2 	2 	6 	6 	2 	0 	2 	2049 	1869 	171 	44 	225
+"S 95"	"Riparazione di computer e di beni per uso personale e per.. "	41016 	39455 	2283 	2828 	172 	2858 	2305 	74 	95 	78 	5742 	5161 	58 	237 	-14 	32184 	31822 	2139 	2486 	95 	232 	167 	12 	10 	13
+"S 96"	"Altre attività di servizi per la persona                    "	192063 	183986 	8294 	10739 	5014 	13703 	10482 	289 	465 	1048 	30278 	27116 	313 	1759 	814 	145341 	144531 	7615 	8440 	3030 	2741 	1857 	77 	75 	122
+"T   "	"Attività di famiglie e convivenze come datori di lavoro p.. "	24 	20 	4 	4 	2 	2 	2 	0 	0 	1 	2 	1 	0 	1 	0 	11 	11 	3 	2 	0 	9 	6 	1 	1 	1
+"T 97"	"Attività di famiglie e convivenze come datori di lavoro p.. "	14 	10 	2 	2 	0 	1 	1 	0 	0 	0 	2 	1 	0 	1 	0 	4 	4 	1 	1 	0 	7 	4 	1 	0 	0
+"T 98"	"Produzione di beni e servizi indifferenziati per uso prop.. "	10 	10 	2 	2 	2 	1 	1 	0 	0 	1 	0 	0 	0 	0 	0 	7 	7 	2 	1 	0 	2 	2 	0 	1 	1
+"U   "	"Organizzazioni ed organismi extraterritoriali               "	9 	6 	1 	0 	1 	2 	2 	1 	0 	0 	1 	0 	0 	0 	0 	1 	1 	0 	0 	0 	5 	3 	0 	0 	1
+"U 99"	"Organizzazioni ed organismi extraterritoriali               "	9 	6 	1 	0 	1 	2 	2 	1 	0 	0 	1 	0 	0 	0 	0 	1 	1 	0 	0 	0 	5 	3 	0 	0 	1
+"NC  "	"Imprese non classificate                                    "	392742 	2672 	141436 	23771 	-111766 	215764 	869 	72241 	9254 	-54721 	85134 	398 	17406 	6236 	-15992 	56209 	992 	45154 	6761 	-35199 	35635 	413 	6635 	1520 	-5854
+"TOT "	"TOTALE                                                      "	6057647 	5144383 	371705 	357379 	2134 	1539965 	1043841 	100563 	50955 	3343 	1063249 	832311 	27895 	50146 	-2296 	3243682 	3139288 	232367 	248660 	1014 	210751 	128943 	10880 	7618 	73

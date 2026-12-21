@@ -8,3 +8,7 @@ __pycache__/
 .env
 .env.*
 !.env.example
+/outputs/v26_20261221/tmp/
+/outputs/v26_20261221/*.inspect.ndjson
+/outputs/v26_20261221/Replica_Italia_v26.zip
+/docs/proposals/v26/check.jpg
