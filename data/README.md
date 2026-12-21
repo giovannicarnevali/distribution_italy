@@ -57,3 +57,14 @@ ameco_tfp.csv (fetch_ameco_tfp.py: 14 serie AMECO in un file, input di tfp_ident
 ## preliminary/ — NON DATI REALI
 
 `did_eurostat_sectors_SIMULATO.csv`, `did_privatizzazioni_SIMULATO.csv` (DiD preliminare, §6bis.2), `specializzazione_lockin_SIMULATO.csv` (vecchia §5bis.2, sostituita dai dati Comtrade). Conservati solo per tracciabilità.
+
+### Aggiunti in v28 (`scripts/python/v28_econometrics.py`, 21/12/2026)
+- `v28_series.csv` — le undici serie usate dagli esperimenti, ricostruite da `raw/ameco` con le definizioni di §2.2.
+- `v28_perron_yabu_known.csv` — Wald quasi-GLS a data nota (7 serie × 3 date): α stimato, median-unbiased e troncato; γ, δ; W; p χ², p simulati sotto I(1) e I(0), p robusto, p Holm.
+- `v28_perron_yabu_expw.csv` — Exp-W a data ignota con p simulati.
+- `v28_perron_yabu_size.csv` — dimensione e potenza simulate del test con p χ² (T=65).
+- `v28_omega_cumulative_change.csv` — variazione cumulata di ω dal 1992 su 1-5 anni, rango e p sotto cammino casuale.
+- `v28_ecm_bivariate.csv` — ECM Engle-Granger e VECM(1) a rango 1 per (r, ω), due campioni.
+- `v28_period_means_hac.csv` — differenze di medie 1995-2007 vs 1970-79 con errori HAC per le cinque varianti di r.
+- `v28_diff_regressions.csv` — Δ(variante di r) su Δω, HAC, due campioni.
+- `v28_results.txt` — riepilogo leggibile di tutto quanto sopra.

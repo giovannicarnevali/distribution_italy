@@ -1,0 +1,7 @@
+scenario,rifiuti_chi2_5pct,repliche
+H0 RW con deriva,0.212,500
+"H0 AR(0,7)+trend",0.11,500
+"H0 AR(0,9)",0.172,500
+"H1 salto -4 sd, AR(0,7)",0.97,500
+"H1 salto -4 sd, RW",0.978,500
+"H1 pendenza -0,3 sd/anno, AR(0,7)",0.86,500

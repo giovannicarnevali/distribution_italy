@@ -1,15 +1,15 @@
 # distribution_italy
 
 **Le lotte di classe in Italia. Fasi del declino italiano 1980–2024**
-Working paper di Giovanni Battista Carnevali. Versione corrente **v27 REPLICA**, 21 dicembre 2026, 111 pagine.
+Working paper di Giovanni Battista Carnevali. Versione corrente **v28 ROBUST**, 21 dicembre 2026, 111 pagine (base v27 REPLICA, conservata).
 
-[Paper PDF](paper/working_paper_v27_REPLICA.pdf) · [Paper Word](paper/working_paper_v27_REPLICA.docx) · [Guida al refereaggio](REFEREE_GUIDE.md)
+[Paper PDF](paper/working_paper_v28_ROBUST.pdf) · [Paper Word](paper/working_paper_v28_ROBUST.docx) · [Refereaggio della v27](docs/REFEREE_REPORT_v27_Claude.md) · [Esperimenti v28](docs/proposals/v28/README.md) · [Registro modifiche v28](outputs/v28_20261221/modifiche_v28.csv) · [Guida al refereaggio (v27)](REFEREE_GUIDE.md)
 
 [Excel con 34 fogli](outputs/v26_20261221/Italia_v27.xlsx) · [Archivio di replica ZIP](outputs/v26_20261221/Replica_Italia_v27.zip) · [Dati e programmi](outputs/v26_20261221/README.md)
 
 La cartella `outputs/v26_20261221` mantiene il nome assegnato all’avvio della revisione. Il manoscritto e il pacchetto aggiornati sono identificati dal suffisso v27.
 
-Lettura econometrica del declino italiano come sequenza di regimi di conflitto distributivo (profit squeeze fordista 1970-79; restaurazione istituzionale post-Maastricht 1992-2007; finanziarizzazione ed export-led 2008-2024), in un quadro Marx-Goodwin-Sylos Labini-Aglietta-Godley-Graziani-Bellofiore. Dati AMECO 1960-2024, Eurostat NACE A64 1995-2024, OCSE EO/MSTI, World Bank. Metodi: PELT, Quandt-Andrews, Chow narrativi HAC + Holm-Bonferroni, Bai-Perron (strucchange e replica Python), Synthetic Control (con estensione alla Grecia), cointegrazione/VECM, decomposizione di Kalecki, identità distributiva della TFP (Felipe-McCombie), equazione di produttività di Sylos Labini, composizione tecnologica dell'export (UN Comtrade, tassonomia di Lall).
+Lettura econometrica del declino italiano come sequenza di regimi di conflitto distributivo (profit squeeze fordista 1970-79; restaurazione istituzionale post-Maastricht 1992-2007; finanziarizzazione ed export-led 2008-2024), in un quadro Marx-Goodwin-Sylos Labini-Aglietta-Godley-Graziani-Bellofiore. Dati AMECO 1960-2024, Eurostat NACE A64 1995-2024, OCSE EO/MSTI, World Bank. Metodi: PELT, Quandt-Andrews, Chow narrativi HAC + Holm-Bonferroni (condizionali alla stazionarietà), test di rottura robusti a I(0)/I(1) alla Perron-Yabu con p simulati (v28), Bai-Perron (strucchange e replica Python), Synthetic Control (con estensione alla Grecia), cointegrazione/VECM, decomposizione di Kalecki, identità distributiva della TFP (Felipe-McCombie), equazione di produttività di Sylos Labini, composizione tecnologica dell'export (UN Comtrade, tassonomia di Lall).
 
 ## Struttura del repository
 
@@ -23,7 +23,8 @@ docs/
   SMONTAGGIO.md           tabella di smontaggio in 4 paper tematici e piano di revisione a pezzi (30 sedute)
   COLLABORATION.md        protocollo multi-LLM: ruoli, formato delle review, triage
 paper/
-  working_paper_v27_REPLICA.docx / .pdf
+  working_paper_v28_ROBUST.docx / .pdf
+  working_paper_v27_REPLICA.docx / .pdf (versione precedente, con pacchetto outputs/v26_20261221)
   working_paper_v24i*, working_paper_v25*, working_paper_v26* (versioni precedenti)
   archive/                          versioni precedenti (v22-v24h)
 data/

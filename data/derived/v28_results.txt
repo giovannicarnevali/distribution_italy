@@ -1,0 +1,94 @@
+=== 1. Dimensione/potenza del Wald quasi-GLS con p chi2 (T=65): motiva i p simulati
+                         scenario  rifiuti_chi2_5pct  repliche
+                 H0 RW con deriva              0.212       500
+                 H0 AR(0,7)+trend              0.110       500
+                       H0 AR(0,9)              0.172       500
+          H1 salto -4 sd, AR(0,7)              0.970       500
+               H1 salto -4 sd, RW              0.978       500
+H1 pendenza -0,3 sd/anno, AR(0,7)              0.860       500
+=== 1a. Perron-Yabu a data nota (Wald quasi-GLS). p_chi2 asintotico; p simulati sotto I(1) e I(0); Holm sui p robusti (21 test)
+serie  data  alpha_ols  alpha_m  alpha_ms  gamma  delta      W  p_chi2  p_I1_simulato  p_I0_simulato  p_robusto  p_holm
+omega  1979      0.860    1.000     1.000 -0.328 -0.105  0.267   0.875          0.884          0.849      0.884   1.000
+omega  1992      0.690    0.900     1.000 -0.893  0.084  0.838   0.658          0.703          0.624      0.703   1.000
+omega  2008      0.851    1.000     1.000  1.554  0.106  2.907   0.234          0.364          0.353      0.364   1.000
+    r  1979      0.825    1.000     1.000 -0.210  0.060  0.436   0.804          0.838          0.778      0.838   1.000
+    r  1992      0.790    1.000     1.000 -0.057  0.059  0.279   0.870          0.891          0.846      0.891   1.000
+    r  2008      0.831    1.000     1.000 -0.916  0.100  4.708   0.095          0.254          0.200      0.254   1.000
+ REER  1979      0.750    0.963     1.000  0.033  0.015  2.082   0.353          0.442          0.473      0.473   1.000
+ REER  1992      0.880    1.000     1.000 -0.154 -0.003 13.627   0.001          0.111          0.072      0.111   1.000
+ REER  2008      0.851    1.000     1.000  0.028 -0.008  0.521   0.771          0.789          0.746      0.789   1.000
+ CA_Y  1979      0.655    0.808     0.808 -3.422  0.025  8.395   0.015          0.172          0.059      0.172   1.000
+ CA_Y  1992      0.649    0.829     0.829  2.873  0.085  7.007   0.030          0.217          0.107      0.217   1.000
+ CA_Y  2008      0.630    0.778     0.778  0.578  0.175  1.908   0.385          0.498          0.490      0.498   1.000
+  X_Y  1979      0.680    0.845     0.845 -2.639 -0.096  5.503   0.064          0.254          0.134      0.254   1.000
+  X_Y  1992      0.723    1.000     1.000  2.486  0.244  7.032   0.030          0.206          0.113      0.206   1.000
+  X_Y  2008      0.731    0.922     1.000 -5.136  0.385 19.417   0.000          0.039          0.020      0.039   0.819
+   IK  1979      0.822    1.000     1.000  0.141  0.020  0.150   0.928          0.946          0.937      0.946   1.000
+   IK  1992      0.862    1.000     1.000 -0.825  0.094  4.699   0.095          0.298          0.258      0.298   1.000
+   IK  2008      0.872    1.000     1.000 -0.796  0.119  4.316   0.116          0.260          0.259      0.260   1.000
+    q  1979      0.764    1.000     1.000  0.050  0.006  2.970   0.227          0.386          0.586      0.586   1.000
+    q  1992      0.829    1.000     1.000  0.034 -0.002  0.930   0.628          0.695          0.780      0.780   1.000
+    q  2008      0.817    1.000     1.000  0.033 -0.009  1.375   0.503          0.569          0.591      0.591   1.000
+Sopravvivono a Holm al 5%: 0 su 21
+omega  ExpW=  3.04  max W in 1974  p sotto I(1)=0.704  p sotto I(0)=0.676
+r      ExpW=  1.53  max W in 1969  p sotto I(1)=0.853  p sotto I(0)=0.768
+REER   ExpW=  3.11  max W in 1992  p sotto I(1)=0.803  p sotto I(0)=0.708
+CA_Y   ExpW=  1.87  max W in 1979  p sotto I(1)=0.846  p sotto I(0)=0.659
+X_Y    ExpW=  5.94  max W in 2008  p sotto I(1)=0.439  p sotto I(0)=0.267
+IK     ExpW=  1.32  max W in 1974  p sotto I(1)=0.957  p sotto I(0)=0.952
+q      ExpW=  4.35  max W in 1973  p sotto I(1)=0.577  p sotto I(0)=0.603
+=== 1c. Variazione cumulata di omega su h anni dal 1992: rango fra tutte le finestre del campione e p sotto RW con deriva
+ h  variazione_1992_piu_h  rango_su_finestre  finestre  p_RW_caduta_massima  repliche
+ 1                 -1.105                 13        64                1.000      2000
+ 2                 -3.031                  2        63                0.872      2000
+ 3                 -5.000                  1        62                0.284      2000
+ 4                 -4.404                  4        61                0.820      2000
+ 5                 -4.288                  8        60                0.930      2000
+=== 2. ECM / VECM bivariato (r, omega)
+campione                1961-2024
+N                              63
+EG_beta_omega             -0.0561
+ECM_aggiustamento         -0.0285
+ECM_aggiustamento_ES       0.0421
+ECM_aggiustamento_p        0.4987
+ECM_delta_omega           -0.3496
+ECM_delta_omega_ES          0.043
+semivita_anni             23.9815
+VECM_beta_omega            0.0842
+VECM_alpha_r              -0.0453
+VECM_alpha_r_ES            0.0315
+VECM_alpha_omega           0.2382
+VECM_alpha_omega_ES        0.0733
+campione                1992-2024
+N                              32
+EG_beta_omega              -0.227
+ECM_aggiustamento         -0.0984
+ECM_aggiustamento_ES       0.0637
+ECM_aggiustamento_p        0.1223
+ECM_delta_omega           -0.3108
+ECM_delta_omega_ES         0.0698
+semivita_anni              6.6935
+VECM_beta_omega           -1.8606
+VECM_alpha_r               0.0399
+VECM_alpha_r_ES            0.0242
+VECM_alpha_omega          -0.2086
+VECM_alpha_omega_ES        0.0521
+=== 3. Tesi 3 (livello fase 4 1995-2007 > fase 1 1970-79): differenza di medie con errori HAC(3)
+      variante  media_1970_79  media_1995_2007  differenza_pp  ES_HAC      t  p_bilaterale  p_unilaterale
+             r          8.093            9.404          1.312   0.292  4.491         0.000          0.000
+       r_prime          9.387           10.545          1.157   0.379  3.053         0.002          0.001
+       r_gross         16.488           16.214         -0.274   0.668 -0.410         0.682          0.659
+       r_NETTO          3.881            4.911          1.030   0.298  3.452         0.001          0.000
+r_NETTO_strict          4.505            5.507          1.002   0.364  2.752         0.006          0.003
+=== 4. Delta r_variante = a + b Delta omega, HAC(3)
+      variante  campione  N   beta  ES_HAC     p    R2   corr
+             r 1992-2024 33 -0.306   0.076 0.000 0.547 -0.740
+             r 1961-2024 64 -0.346   0.037 0.000 0.721 -0.849
+       r_prime 1992-2024 33 -0.337   0.090 0.000 0.513 -0.716
+       r_prime 1961-2024 64 -0.390   0.044 0.000 0.693 -0.833
+       r_gross 1992-2024 33 -0.320   0.119 0.007 0.360 -0.600
+       r_gross 1961-2024 64 -0.373   0.054 0.000 0.524 -0.724
+       r_NETTO 1992-2024 33 -0.305   0.079 0.000 0.530 -0.728
+       r_NETTO 1961-2024 64 -0.352   0.035 0.000 0.727 -0.852
+r_NETTO_strict 1992-2024 33 -0.337   0.091 0.000 0.513 -0.717
+r_NETTO_strict 1961-2024 64 -0.400   0.041 0.000 0.715 -0.846
