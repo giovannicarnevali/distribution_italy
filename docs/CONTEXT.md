@@ -5,7 +5,7 @@
 Versione corrente `paper/working_paper_v28d_COMPLETO.docx` (HANDOFF §1). Recepimento integrale dell'audit esterno, compresi i rilievi H. Punti stabili:
 
 - **Il 1980-91 è una transizione in due tempi, non un regime** (1980-86: riallineamenti, disavanzo, inflazione, ω −3,5 punti; 1987-92: banda stretta, ω e r stabili, deficit esterno). I «tre regimi» dell'abstract restano 1970-79, 1992-2007, 2008-24.
-- **«Export-led 2.0» è una configurazione dei saldi, non un traino**: nel 2014-24 il contributo delle esportazioni nette alla crescita in volume è nullo; l'avanzo corrente riflette la domanda interna compressa. Non scrivere «trainata dalle esportazioni».
+- **«Export-led 2.0» = motore del regime senza slancio** (v28e, decisione dell'autore): con la domanda interna compressa l'export è l'unica domanda ammessa e la sua funzione è disciplinare il salario (Kalecki 1943 esteso al lavoro precario); il contributo netto alla crescita nel 2014-24 è nullo perché le importazioni seguono le esportazioni. Non scrivere «trainata dalle esportazioni» come fonte della crescita, né «un saldo, non un traino» (formulazione v28d ritirata).
 - **δ IRAP = 3,15 = 2,25 × (quota aggiustata / quota diretta)**: propagazione della riclassificazione al reddito imputato agli autonomi; limite superiore. A costo dei fattori il gradino IRAP quasi scompare e Bai-Perron dà 1970, 1994, 2008: il break 1983 dipende dalla scala (pendente q).
 - Calendario unico (§5.2): data di rottura = primo anno post; PELT e Bai-Perron riportano l'ultimo anno pre.
 - La rendita non reinvestita delle privatizzate è un'ipotesi non identificata (Barkai manifattura > energia); il rapporto RMSPE dello SCM è privo di segno; le quattro misure aggiustate di r non sono conferme indipendenti.

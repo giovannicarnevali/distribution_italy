@@ -1,4 +1,4 @@
-# v28 ROBUST / v28b POWER / v28c AUDIT / v28d COMPLETO — pacchetto di replica (21-22 dicembre 2026)
+# v28 ROBUST / v28b POWER / v28c AUDIT / v28d COMPLETO / v28e MOTORE — pacchetto di replica (21-22 dicembre 2026)
 
 Contenuto:
 - `esegui.py` — rigenera `data/derived/v28_*.csv` con `scripts/python/v28_econometrics.py` (solo Python: numpy, pandas, scipy, statsmodels alle versioni di `../v26_20261221/requirements.txt`; ~20 minuti con 2.000/1.000 repliche) e ne copia una fotografia in `risultati/`.
@@ -30,3 +30,7 @@ Identificazione: `paper/working_paper_v28_ROBUST.docx` e `.pdf`, MD5 in `docs/HA
 - `modifiche_v28d.csv` — registro delle 27 modifiche v28c → v28d: 25 M, 2 E (Gandolfo; spostamento di A.6-A.7).
 - DOCX: `scripts/docx/build_v28d.py <cartella v28c decompressa e unita>`. `paper/working_paper_v28d_COMPLETO.docx`, MD5 in `docs/HANDOFF.md`. v28c, v28b, v28 e v27 conservate in `paper/`.
 - `data/company_cases/registro_fonti_6bis_7-10.csv` — registro delle grandezze dei casi aziendali con fonte dichiarata e stato di verifica (R14).
+
+## v28e MOTORE (22 dicembre 2026)
+
+- Decisione dell'autore sul R12: «export-led 2.0» come motore del regime senza slancio, con funzione disciplinante sul salario (Kalecki 1943 esteso al lavoro precario). `modifiche_v28e.csv` (5 M, 1 E); `scripts/docx/build_v28e.py <cartella v28d>`. `paper/working_paper_v28e_MOTORE.docx`, MD5 in `docs/HANDOFF.md`. Nessun esperimento nuovo.

@@ -396,3 +396,10 @@ Persistenza e riduzione coesistono: abstract, §5bis.3 (P602), Tabella 9.1 (P114
 - Rieseguire i Chow F di §5.5a con la convenzione: l'audit stesso riproduce 11 rifiuti ordinari e 4 HAC con primo anno post = etichetta (§4.2), cioè la convenzione dichiarata; nulla da cambiare.
 - Posizione patrimoniale sull'estero (attività/passività): fonte Banca d'Italia non raggiungibile da qui.
 - Abstract più breve, articolo selettivo (HC4): decisione sulla destinazione già presa (quattro paper), esecuzione fuori da questa versione.
+
+
+---
+
+## Addendum v28e MOTORE (22 dicembre 2026) — decisione dell'autore sul R12
+
+L'autore non condivide la formulazione v28d «un saldo, non un traino». Lettura adottata (sua): se si comprime la domanda interna, resta solo l'export come motore del regime; la sua funzione è disciplinare il salario (Kalecki 1943, *Political Aspects of Full Employment*, esteso al lavoro precario: occupazione crescente ma precaria + vincolo esterno sostituiscono la disciplina della disoccupazione); è un motore senza slancio, per questo non se ne vede l'effetto di traino. I numeri dell'esperimento 8 restano invariati e nel testo: contributo netto nullo, perché le importazioni seguono le esportazioni e la domanda interna è tenuta bassa. Precisazioni del redattore recepite: il titolo di Kalecki è *Political Aspects*, non «conseguenze economiche»; l'estensione al lavoro precario è attribuita come estensione, non come lettera di Kalecki; «pieno impiego» non è usato per il 2014-24 (disoccupazione dal 12,9% al 6,5%, AMECO ZUTN; massimo storico dell'occupazione solo nel 2022-24). Sei modifiche (5 M, 1 E: voce Kalecki 1943), `outputs/v28_20261221/modifiche_v28e.csv`; nessun esperimento nuovo.
