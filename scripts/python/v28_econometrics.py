@@ -16,11 +16,16 @@ r' = UQGD/K_corr; r_gross = UOGD/K_corr; r_NETTO = UQND/(K_corr+UWCD); r_NETTO_s
 omega = ALCD0; I/K = UIGT/K_corr; q = K_corr/UWCD; REER = XUNRQ; CA/Y = UBCA/UVGD; X/Y = UXGS/UVGD.
 
 Il test di break a data nota segue Perron e Yabu (2009, JBES 27(3), 369-396), modello III
-(salto di livello e di pendenza): (1) OLS di y su costante, trend, DU, DT; (2) stima AR(k) dei
-residui con correzione di bias del primo ordine e troncamento super-efficiente
+(salto di livello e di pendenza): (1) OLS di y su costante, trend, DU, DT; (2) stima AR(1) dei
+residui, resa median-unbiased per inversione della funzione mediana simulata e troncata a 1
 (alpha_MS = 1 se |alpha_M - 1| < T^(-1/2)); (3) quasi-differenziazione con alpha_MS, OLS, Wald
-sui due parametri di rottura con covarianza HAC. Con alpha_MS = 1 il test coincide con quello in
-differenze prime (impulso + gradino). La distribuzione limite è chi-quadro(2) sotto I(0) e I(1).
+sui due parametri di rottura con varianza di lungo periodo scalare (Bartlett). Con alpha_MS = 1 il
+test coincide con quello in differenze prime (impulso + gradino). Nel modello di Perron-Yabu la
+distribuzione limite è chi-quadro(2) sotto I(0) e I(1) (con innovazioni normali: Remark 1 della
+versione IMES); questa implementazione è un ADATTAMENTO con calibrazione condizionale alle due nulle
+simulate (RW con deriva; AR(1) attorno a trend) e non garantisce la dimensione per ogni processo:
+con incrementi a autocorrelazione negativa (-0,5) rifiuta il 16-19% (audit esterno, 22/12/2026).
+Potenza size-corrected: scripts/python/v28b_power_and_drift.py.
 La stima median-unbiased di alpha è ottenuta per inversione della funzione mediana simulata per
 il disegno (Andrews 1993), al posto della Roy-Fuller usata da Perron-Yabu: è dichiarato nel testo.
 Il file v28_perron_yabu_size.csv riporta dimensione e potenza simulate del test (T=65).
@@ -82,7 +87,8 @@ def mu_table(T, tb_pos, nsim=600):
     if key not in _MU:
         t = np.arange(1, T + 1); DU = (t > tb_pos + 1).astype(float); DT = DU * (t - (tb_pos + 1))
         X = np.column_stack([np.ones(T), t, DU, DT]); r = np.random.default_rng(1000 + tb_pos)
-        _MU[key] = np.array([np.median([_alpha_ols(_ar1(a, r.normal(0, 1, T)), X) for _ in range(nsim)]) for a in GRID])
+        med = np.array([np.median([_alpha_ols(_ar1(a, r.normal(0, 1, T)), X) for _ in range(nsim)]) for a in GRID])
+        _MU[key] = np.maximum.accumulate(med) + 1e-9 * np.arange(len(med))  # inviluppo crescente (v28c): np.interp richiede ascisse crescenti
     return _MU[key]
 
 def py_known(y, tb_pos, hac_lags=3):
@@ -110,8 +116,8 @@ def py_known(y, tb_pos, hac_lags=3):
     return dict(alpha_ols=alpha, alpha_m=alpha_m, alpha_ms=alpha_ms, W=W, p_chi2=1 - stats.chi2.cdf(W, 2),
                 gamma=beta[idx[0]], delta=beta[idx[1]], T=T)
 
-def py_expw(y, trim=0.15, **kw):
-    T = len(y); lo, hi = int(np.floor(trim * T)), int(np.ceil((1 - trim) * T))
+def py_expw(y, trim=0.15, min_side=10, **kw):
+    T = len(y); lo, hi = max(int(np.floor(trim * T)), min_side - 1), min(int(np.ceil((1 - trim) * T)), T - min_side)  # v28c: almeno min_side osservazioni per lato
     Ws = np.array([py_known(y, tb, **kw)['W'] for tb in range(lo, hi)])
     return float(np.log(np.mean(np.exp(Ws / 2)))), int(lo + np.argmax(Ws)), Ws
 
@@ -159,14 +165,19 @@ log('=== 1. Dimensione/potenza del Wald quasi-GLS con p chi2 (T=65): motiva i p 
 
 NREP = int(sys.argv[1]) if len(sys.argv) > 1 else 2000
 NREP_EXPW = int(sys.argv[2]) if len(sys.argv) > 2 else 1000
-dates = {1979: 1979, 1992: 1992, 2008: 2008}   # ultima osservazione del segmento precedente
+# Convenzione di datazione (v28c, allineata a §5.2 del paper e alla Tabella 5.2): l'anno candidato è il
+# PRIMO anno del nuovo segmento; l'ultima osservazione pre è l'anno precedente. La v28 usava l'anno
+# candidato come ultimo anno pre (post dall'anno seguente): quei risultati sono conservati in
+# outputs/v28_20261221/risultati/ e si riottengono con CONVENZIONE = 'ultimo_pre'.
+CONVENZIONE = 'primo_post'
+dates = [1979, 1992, 2008]
 rows = []
 for name in ['omega', 'r', 'REER', 'CA_Y', 'X_Y', 'IK', 'q']:
     y = S[name].dropna(); yv = y.values if name not in ('q', 'REER') else np.log(y.values)
     for d in dates:
-        tb = int(np.where(y.index.values == d)[0][0])
+        tb = int(np.where(y.index.values == d)[0][0]) - (1 if CONVENZIONE == 'primo_post' else 0)
         res = py_known(yv, tb); p1, p0, a0 = simulate_known(yv, tb, nrep=NREP)
-        rows.append(dict(serie=name, data=d, trasformazione='log' if name in ('q', 'REER') else 'livello', **res,
+        rows.append(dict(serie=name, data=d, convenzione=CONVENZIONE, primo_anno_post=int(y.index.values[tb + 1]), trasformazione='log' if name in ('q', 'REER') else 'livello', **res,
                          p_I1_simulato=p1, p_I0_simulato=p0, p_robusto=max(p1, p0), repliche=NREP))
 PY = pd.DataFrame(rows)
 # Holm sulla famiglia 7 x 3
@@ -188,7 +199,7 @@ for name in ['omega', 'r', 'REER', 'CA_Y', 'X_Y', 'IK', 'q']:
     _, imax, _ = py_expw(yv)
     rows.append(dict(serie=name, ExpW=obs, data_maxW=int(y.index.values[imax]), p_I1_simulato=p1, p_I0_simulato=p0, p_robusto=max(p1, p0), alpha_I0=a, repliche=NREP_EXPW))
     log(f'{name:6s} ExpW={obs:6.2f}  max W in {y.index.values[imax]}  p sotto I(1)={p1:.3f}  p sotto I(0)={p0:.3f}')
-EX = pd.DataFrame(rows); EX.to_csv(OUT / 'v28_perron_yabu_expw.csv', index=False)
+EX = pd.DataFrame(rows); EX['convenzione_data_maxW'] = 'ultimo anno pre'; EX.to_csv(OUT / 'v28_perron_yabu_expw.csv', index=False)
 
 # ----------------------------------------------------------------------------- 1c. variazioni cumulate
 log('=== 1c. Variazione cumulata di omega su h anni dal 1992: rango fra tutte le finestre del campione e p sotto RW con deriva')

@@ -208,3 +208,74 @@ Contro l'alternativa rilevante — una caduta di cinque punti distribuita su tre
 **Implicazioni per le conclusioni.** Abstract, §5.5c, §9.2 e Tabella 9.1 (v28b) distinguono tre domande: la discontinuità è osservabile (sì); è statisticamente identificabile (solo in parte: i test a una data non hanno potenza, il test di deriva rifiuta a finestra nota e non a finestra ignota; con 65 osservazioni un cammino casuale con tre innovazioni negative e un cambiamento istituzionale graduale sono quasi indistinguibili — limite di informazione); è attribuibile alle trasformazioni istituzionali del 1992-93 (non con la sola serie aggregata: serve informazione aggiuntiva, p. es. l'esposizione differenziale delle branche alle istituzioni salariali su conti per branca dal 1970, EU KLEMS). La v28b non fornisce evidenza contraria all'interpretazione del 1992; ridimensiona la forza dell'evidenza econometrica addotta a suo sostegno — e, rispetto alla v28, ridimensiona anche la forza dell'evidenza contraria.
 
 **Strade aperte.** (i) Test a transizione graduale con potenza verificata in simulazione prima dell'uso (p. es. Harvey-Leybourne-Taylor 2009; smooth-transition break); (ii) identificazione con esposizione settoriale: quota salari per branca 1970-2017 (EU KLEMS) ed esposizione pre-1992 alla scala mobile / sindacalizzazione, in un disegno a esposizione continua con confronto 1993-95 vs 1985-91. La seconda è probabilmente la più produttiva.
+
+
+---
+
+## Addendum v28c AUDIT (22 dicembre 2026) — recepimento dell'audit esterno
+
+Fonte: `docs/audits/v28_0154d34/Audit_indipendente_v28.md` e `Replica_e_validazione_v28.zip` (revisore esterno, commit 004f08e), che ha replicato integralmente la v28 (PASS) e sollevato sedici rilievi R01-R16. R01 (potenza) era già recepito nella v28b. Questo addendum documenta i rilievi recepiti nella v28c, quelli lasciati all'autore e le correzioni a questo stesso file.
+
+### Correzioni a questo file (errori della v28 conservati sopra, non riscritti)
+
+- Esperimento 1, «Interpretazione»: «64% per un salto di 2 deviazioni standard» è la potenza con la regola χ² (dimensione 21%); con la regola usata sui dati (p simulato) è il 7,5% (v28b, `v28b_power_sizecorrected.csv`). La frase sopra resta come documentazione dell'errore.
+- Esperimento 1, «Risultato nullo»: «0 con p robusto < 0,05 (il più basso: X/Y-2008, 0,039)» è incoerente: 0,039 < 0,05, quindi i test con p grezzo sotto 0,05 erano 1 su 21 (X/Y-2008), nessuno dopo Holm. Il testo della v28/v28b (§5.5c) diceva correttamente «1 con p non corretto sotto 0,05».
+
+### R03 — Convenzione di datazione (M, recepito)
+
+**Rilievo.** §5.2 dichiara che il test F di Chow etichetta la rottura con il primo anno del nuovo segmento (PELT con l'ultimo del precedente); lo script v28 usava invece l'anno candidato come ultima osservazione pre (post dal successivo). Le Tabelle 5.2 e 5.3 erano quindi su convenzioni diverse.
+
+**Modifica.** `scripts/python/v28_econometrics.py`: `CONVENZIONE = 'primo_post'` (posizione del break = indice dell'anno − 1); colonne `convenzione` e `primo_anno_post` nei CSV; la convenzione della v28 si riottiene con `CONVENZIONE = 'ultimo_pre'` e i suoi output restano in `outputs/v28_20261221/risultati/` (quelli della v28c in `risultati/v28c/`). L'Exp-W non dipende dalla convenzione (scorre tutte le date): la colonna `data_maxW` resta l'ultimo anno pre, dichiarato in `convenzione_data_maxW`.
+
+**Risultati** (2.000 repliche; a destra la v28 per confronto):
+
+| serie | anno (primo post) | α_MS | γ | W | p I(1) | p I(0) | p robusto | p Holm | W v28 | p robusto v28 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| omega | 1979 | 1.000 | -0.258 | 0.31 | 0.860 | 0.833 | 0.860 | 1.00 | 0.27 | 0.884 |
+| omega | 1992 | 1.000 | -0.153 | 0.06 | 0.974 | 0.955 | 0.974 | 1.00 | 0.84 | 0.703 |
+| omega | 2008 | 1.000 | 0.969 | 1.99 | 0.485 | 0.421 | 0.485 | 1.00 | 2.91 | 0.364 |
+| r | 1979 | 1.000 | 0.401 | 1.33 | 0.644 | 0.550 | 0.644 | 1.00 | 0.44 | 0.838 |
+| r | 1992 | 1.000 | -0.140 | 0.30 | 0.872 | 0.835 | 0.872 | 1.00 | 0.28 | 0.891 |
+| r | 2008 | 1.000 | -0.347 | 0.61 | 0.786 | 0.757 | 0.786 | 1.00 | 4.71 | 0.254 |
+| REER | 1979 | 1.000 | 0.011 | 1.89 | 0.469 | 0.480 | 0.480 | 1.00 | 2.08 | 0.473 |
+| REER | 1992 | 1.000 | -0.038 | 1.47 | 0.564 | 0.524 | 0.564 | 1.00 | 13.63 | 0.111 |
+| REER | 2008 | 1.000 | 0.032 | 0.48 | 0.805 | 0.752 | 0.805 | 1.00 | 0.52 | 0.789 |
+| CA_Y | 1979 | 0.786 | -0.695 | 0.82 | 0.700 | 0.700 | 0.700 | 1.00 | 8.39 | 0.172 |
+| CA_Y | 1992 | 0.793 | -0.164 | 0.99 | 0.676 | 0.656 | 0.676 | 1.00 | 7.01 | 0.217 |
+| CA_Y | 2008 | 0.779 | -1.452 | 2.76 | 0.418 | 0.361 | 0.418 | 1.00 | 1.91 | 0.498 |
+| X_Y | 1979 | 0.840 | 0.030 | 0.12 | 0.944 | 0.925 | 0.944 | 1.00 | 5.50 | 0.255 |
+| X_Y | 1992 | 1.000 | -0.099 | 1.37 | 0.605 | 0.555 | 0.605 | 1.00 | 7.03 | 0.205 |
+| X_Y | 2008 | 1.000 | -0.852 | 0.54 | 0.798 | 0.772 | 0.798 | 1.00 | 19.42 | 0.039 |
+| IK | 1979 | 1.000 | 0.169 | 0.26 | 0.887 | 0.868 | 0.887 | 1.00 | 0.15 | 0.946 |
+| IK | 1992 | 1.000 | -0.280 | 0.73 | 0.772 | 0.710 | 0.772 | 1.00 | 4.70 | 0.297 |
+| IK | 2008 | 1.000 | -0.344 | 0.81 | 0.718 | 0.691 | 0.718 | 1.00 | 4.32 | 0.260 |
+| q | 1979 | 1.000 | -0.007 | 0.64 | 0.760 | 0.901 | 0.901 | 1.00 | 2.97 | 0.586 |
+| q | 1992 | 1.000 | 0.016 | 0.22 | 0.914 | 0.943 | 0.943 | 1.00 | 0.93 | 0.780 |
+| q | 2008 | 1.000 | 0.011 | 0.49 | 0.802 | 0.821 | 0.821 | 1.00 | 1.38 | 0.591 |
+
+**Interpretazione.** Nessun test è significativo nemmeno con p grezzo (prima: 1 su 21, X/Y-2008 con p 0,04 → ora 0,80: la data 2009 come primo anno post, che l'audit indica a p 0,045, non è una data narrativa del paper). ω-1992: W 0,06, p 0,97 (prima 0,8 e 0,70): posizionare il break prima dell'osservazione del 1992 — che è ancora alta — peggiora il fit del salto. Le conclusioni non cambiano: 0/21 dopo Holm; il test non ha potenza contro l'alternativa rilevante (v28b). Exp-W identici alla v28 al terzo decimale.
+
+**Testo.** Abstract IT/EN, §5.5c, Tabella 5.3, Tabella 9.1 (`modifiche_v28c.csv`, posizioni P19, P27, P523-P525, P1109). Il testo riporta entrambi i valori di ω-1992 (0,97 / 0,70) per non nascondere la sensibilità alla convenzione.
+
+### R02 e R09 — Validità della procedura e dettagli di implementazione (M, recepiti)
+
+**Rilievo R02.** La frase «stessa distribuzione limite sotto I(0) e sotto I(1)» vale per la procedura di Perron-Yabu, non per questo adattamento (α stimato con OLS sui residui e corretto per inversione della mediana simulata; varianza di lungo periodo scalare; p simulati sotto due nulle specifiche). L'audit mostra che sotto incrementi con autocorrelazione negativa (−0,5) la procedura rifiuta il 16-19% al 5% nominale. **Modifica**: §5.5c presenta ora la procedura come «adattamento con calibrazione condizionale» e dichiara il 16-19%; docstring dello script riscritta.
+
+**Rilievo R09.** La funzione mediana simulata non era monotona (np.interp richiede ascisse crescenti); il trimming dell'Exp-W al 15% lasciava 9 osservazioni sul lato corto. **Modifica**: inviluppo crescente `np.maximum.accumulate`; almeno 10 osservazioni per lato. Effetto numerico nullo ai decimali riportati.
+
+### R04, R05, R06, R10, R11 — Coerenza del testo (M, recepiti)
+
+- R04: §9.2-bis chiamava ancora «empiricamente solidi» il break ω 1994 e la biforcazione Goodwin; riscritto distinguendo la forza dei tre riscontri (P1150).
+- R05: §4.3 (P430) e §2.3 (P173) dicevano che ALCD0 è a costo dei fattori; AMECO la esprime in % del PIL a prezzi di mercato (§2.2). Riscritte P430 e P173; la variante δ = 3,15 è ora «variante ampia», non «base ALCD0». Il valore 3,15 resta: la sua base va documentata dall'autore (pendente).
+- R06: «solo per il resto un fatto economico» (§5.7) e «quel coefficiente» (abstract) presentavano la scomposizione contabile come quota causale; riscritti (P20, P28, P534).
+- R10: Tabella 3.2bis, r_NETTO_strict +1,00 pp: t HAC 2,8 → p<0,01, non p<0,001 (P263); P262 annota HAC.
+- R11: §5.7, il p HAC sull'aggiustamento ECM non è un test formale di non cointegrazione (residuo generato); annotato (P534).
+
+### R15 — Bibliografia (E, recepito)
+
+Pellegrino e Zingales (2017) era già in bibliografia nella v27: il rilievo 10 del refereaggio della v27 era errato su questo punto (erratum aggiunto a `docs/REFEREE_REPORT_v27_Claude.md`) e la v28 aveva aggiunto un duplicato; tolto (P1251).
+
+### Rilievi lasciati all'autore (pendenti in HANDOFF)
+
+- R07 (rendita per branca: con Barkai manifattura > privatizzate, l'etichetta «rendita non reinvestita» è un'ipotesi); R08 (il 1980-91 manca dai regimi dell'abstract: già pendente b); R12 (abstract: elenco dei metodi vs. forza dei risultati); R14 (fonti dei dati aziendali §6bis.7-10: già pendente f); R16 (struttura: già pendente a); base del δ = 3,15.
+- Non recepito: la richiesta dell'audit di ricalcolare anche i Chow F (§5.5a) con la convenzione verificata — la Tabella 5.2 è della v27 e già nella convenzione dichiarata; l'audit non ne contesta i numeri.

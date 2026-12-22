@@ -60,7 +60,7 @@ ameco_tfp.csv (fetch_ameco_tfp.py: 14 serie AMECO in un file, input di tfp_ident
 
 ### Aggiunti in v28 (`scripts/python/v28_econometrics.py`, 21/12/2026)
 - `v28_series.csv` — le undici serie usate dagli esperimenti, ricostruite da `raw/ameco` con le definizioni di §2.2.
-- `v28_perron_yabu_known.csv` — Wald quasi-GLS a data nota (7 serie × 3 date): α stimato, median-unbiased e troncato; γ, δ; W; p χ², p simulati sotto I(1) e I(0), p robusto, p Holm.
+- `v28_perron_yabu_known.csv` — Wald quasi-GLS a data nota (7 serie × 3 date): α stimato, median-unbiased e troncato; γ, δ; W; p χ², p simulati sotto I(1) e I(0), p robusto, p Holm. Dalla v28c l'anno è il primo del nuovo segmento (colonne `convenzione`, `primo_anno_post`); la versione v28 (ultimo anno pre) è in `outputs/v28_20261221/risultati/`.
 - `v28_perron_yabu_expw.csv` — Exp-W a data ignota con p simulati.
 - `v28_perron_yabu_size.csv` — dimensione e potenza simulate del test con p χ² (T=65).
 - `v28_omega_cumulative_change.csv` — variazione cumulata di ω dal 1992 su 1-5 anni, rango e p sotto cammino casuale.

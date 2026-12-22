@@ -1,5 +1,16 @@
 # CONTEXT — conoscenza stabile del progetto
 
+## Aggiornamento v28c AUDIT, 22 dicembre 2026
+
+Versione corrente `paper/working_paper_v28c_AUDIT.docx` (HANDOFF §1). Recepisce l'audit esterno della v28 (`docs/audits/v28_0154d34/`). Punti stabili che ne derivano:
+
+- **Convenzione di datazione unica**: l'anno di una rottura è il primo anno del nuovo segmento (§5.2, Tabella 5.2, Tabella 5.3, script v28); PELT etichetta l'ultimo anno pre e l'Exp-W riporta `data_maxW` come ultimo anno pre, dichiarato. Non mescolare le due convenzioni: ω-1992 ha p 0,97 nella prima e 0,70 nella seconda (W 0,06 contro 0,8), entrambe riportate nel testo.
+- **Il test di §5.5c è un adattamento, non Perron-Yabu puro**: p simulati sotto RW con deriva e AR(1) attorno a trend, dimensione garantita solo sotto quelle nulle (16-19% con incrementi a autocorrelazione −0,5). Non scrivere «stessa distribuzione limite sotto I(0) e I(1)» senza questa qualificazione.
+- **ALCD0 è in percentuale del PIL a prezzi di mercato** (AMECO), non a costo dei fattori; la variante δ = 3,15 della correzione IRAP è «ampia», la sua base resta da documentare.
+- La scomposizione contabile della regressione in differenze (−0,25 su −0,31) è un rapporto fra pendenze condizionato alla definizione di A: non chiamarla quota causale né dire che «il resto è un fatto economico».
+- §9.2-bis: dei tre riscontri, solo S>I post-2014 è «solido»; il break 1992-95 è descrittivo con identificazione limitata; Goodwin è lettura interpretativa (coerente con il rilievo 9 del refereaggio v27).
+- Pellegrino-Zingales (2017) era in bibliografia dalla v27: il rilievo 10 del refereaggio v27 è errato su quella voce.
+
 ## Aggiornamento v28b POWER, 22 dicembre 2026
 
 Corregge la v28 su un punto: la potenza del test di rottura robusto a I(1) va misurata con il p simulato, non con il χ²; così misurata è del 4,5-7,5% contro una caduta di cinque punti in tre anni. Quindi **il risultato nullo della v28 (0/21) non è evidenza contro la rottura del 1992-93: è un test senza potenza**. L'esperimento 5 (salto di deriva, finestra 1993-95 fissata dalla cronologia) rifiuta l'assenza di rottura con p 0,009 (RW) / 0,006 (AR), ma a finestra ignota p 0,44. Lessico stabile da qui in poi: la discontinuità 1992-95 è *osservabile* (fatto descrittivo), *identificabile solo in parte* (limite di informazione: una sola serie di 65 osservazioni; evidenza econometrica debole in entrambe le direzioni), *non attribuibile* causalmente con la sola serie aggregata. Non tornare né alla formulazione v27 («robusta a Holm») né a quella v28 («non un risultato inferenziale» come se fosse stabilito). Potenza di ogni nuovo test verificata in simulazione prima dell'uso.

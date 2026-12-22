@@ -105,6 +105,7 @@ Proposta: togliere Goodwin dall'elenco di §9.2; nella Tabella 9.1 «Lettura int
 Fonte: `docs/proposals/v26/results.txt` (rieseguito), `risultati/Goodwin.csv`.
 
 **10. [B, importante] Citazioni senza voce in bibliografia.**
+*Erratum (22/12/2026, v28c): Pellegrino e Zingales (2017) **era** in bibliografia nella v27 (con DOI); il rilievo è errato su questa voce (errore di estrazione del testo). La v28 aveva aggiunto un duplicato, tolto nella v28c (audit esterno R15). Restano validi Lutz, Graziani 1969, Salvati, Romagnoli, De Cecco.*
 Pagina: p. 56 («Pellegrino e Zingales (2017)», citati tre volte, anche a p. 88 e nella Tabella 9.1); p. 31 («Salvati (1981)», «Romagnoli (1980)»); p. 18 («Lutz (1962), Graziani (1969, 1998)»: Lutz e Graziani 1969 mancano); p. 16 («Marcello De Cecco definì "il keynesismo criminale"», senza anno né voce).
 Proposta: aggiungere le voci (Pellegrino, B., Zingales, L. (2017), *Diagnosing the Italian Disease*, NBER WP 23964; Lutz, V. (1962), *Italy. A Study in Economic Development*, Oxford UP; Graziani, A. (a cura di) (1969), *L'economia italiana: 1945-1970*, Il Mulino — da verificare; Salvati 1981 e Romagnoli 1980 da identificare; De Cecco: indicare il testo) o togliere le citazioni.
 
