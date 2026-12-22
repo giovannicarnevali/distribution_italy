@@ -1,0 +1,6 @@
+scenario,rifiuti_p_simulato_5pct,repliche_esterne,repliche_interne
+H0: RW con deriva (dimensione),0.045,200,400
+"H1: salto immediato −2σ, RW",0.075,200,400
+"H1: salto immediato −4σ, RW",0.34,200,400
+"H1: caduta −4σ in tre anni (−1,33σ/anno), RW",0.045,200,400
+"H1: caduta −5 punti in tre anni con σ(Δω) stimata, RW",0.075,200,400

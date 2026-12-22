@@ -157,3 +157,54 @@ Base: v27_REPLICA (commit `12e9d38`). Origine: rapporto di refereaggio `docs/REF
 
 - Test di rottura a transizione graduale (Harvey-Leybourne-Taylor 2009; smooth transition) — estensione naturale dell'esperimento 1, non eseguita per tempo; indicata in §5.5c come aperta.
 - Replica in R dei test di Perron-Yabu (pacchetto non disponibile su CRAN in forma standard) — non necessaria: lo script Python è autonomo e documentato.
+
+
+---
+
+## Addendum v28b (22 dicembre 2026) — correzione della potenza ed esperimento 5
+
+**Errore della v28, conservato qui sopra così com'era.** La tabella «Dimensione e potenza del test con p χ²» dell'esperimento 1 misurava la potenza con la regola di decisione χ² (p < 0,05), che sotto cammino casuale rifiuta il 21% delle volte: le cifre di potenza (97% per un salto di 4σ) non erano potenza ma dimensione gonfiata, e §5.5c della v28 le riportava. La regola di decisione usata sui dati è il p simulato; la potenza va misurata con quella. Il rilievo è di un revisore esterno (22/12), confermato qui.
+
+**Potenza size-corrected del Wald quasi-GLS a data nota** (regola: p simulato sotto RW < 0,05; `v28b_power_sizecorrected.csv`; 200 repliche esterne × 400 interne; script `scripts/python/v28b_power_and_drift.py`):
+
+| scenario | rifiuti_p_simulato_5pct | repliche_esterne | repliche_interne |
+|---|---|---|---|
+| H0: RW con deriva (dimensione) | 0.045 | 200 | 400 |
+| H1: salto immediato −2σ, RW | 0.075 | 200 | 400 |
+| H1: salto immediato −4σ, RW | 0.34 | 200 | 400 |
+| H1: caduta −4σ in tre anni (−1,33σ/anno), RW | 0.045 | 200 | 400 |
+| H1: caduta −5 punti in tre anni con σ(Δω) stimata, RW | 0.075 | 200 | 400 |
+
+Contro l'alternativa rilevante — una caduta di cinque punti distribuita su tre anni in una serie I(1) — il test della v28 ha potenza del 4,5-7,5%: il suo mancato rifiuto sui dati italiani è quasi privo di contenuto informativo. **Implicazione**: la frase della v28 «i test validi sotto radice unitaria non la distinguono da una persistenza» resta vera ma non sostiene la conclusione «non un risultato inferenziale» con la forza che l'abstract v28 le dava; riscritta.
+
+### Esperimento 5 — Salto di deriva su finestra nota («Modello B»)
+
+**Ipotesi.** L'alternativa coerente con la radice unitaria è un cambiamento permanente e graduale: Δω_t = μ + δ·D_t + e_t con D_t = 1 nel 1993-95; sotto H1 la serie perde 3δ in modo permanente. È il modello proposto dal revisore esterno.
+
+**Specificazione.** t HAC(3) su δ; p simulati sotto RW con deriva (innovazioni ricampionate) e sotto AR(1) attorno a trend; finestre 1993-95 (fissata ex ante dalla cronologia: scala mobile 1992, accordo luglio 1993), 1993-94, 1992-95; controllo della selezione: massimo |t| su tutte le finestre triennali del campione.
+
+**Baseline.** Esperimento 1 (p 0,70) ed esperimento 1c (p 0,28 per la caduta massima).
+
+**Risultati** (`v28b_drift_shift.csv`):
+
+| finestra | delta_punti_per_anno | t_HAC | p_I1_simulato | p_I0_simulato | p_robusto | alpha_I0 | repliche |
+|---|---|---|---|---|---|---|---|
+| 1993-95 (narrativa: scala mobile 1992, Ciampi-Giugni 1993) | -1.468 | -7.658 | 0.01 | 0.006 | 0.01 | 0.896 | 2000 |
+| 1993-94 | -1.289 | -7.037 | 0.054 | 0.054 | 0.054 | 0.896 | 2000 |
+| 1992-95 | -1.153 | -3.669 | 0.083 | 0.06 | 0.083 | 0.896 | 2000 |
+| ignota: massimo |t| su tutte le finestre triennali | nan | 7.658 | 0.44 | 0.34 | 0.44 | 0.896 | 500 |
+
+**Potenza size-corrected del test di deriva** (`v28b_drift_shift_power.csv`):
+
+| scenario | rifiuti_p_simulato_5pct | repliche_esterne | repliche_interne |
+|---|---|---|---|
+| H0: RW con deriva (dimensione) | 0.03 | 200 | 400 |
+| H1: caduta −4σ in tre anni, RW | 0.38 | 200 | 400 |
+| H1: caduta −5 punti in tre anni con σ(Δω) stimata, RW | 0.52 | 200 | 400 |
+| H1: salto immediato −4σ, RW | 0.01 | 200 | 400 |
+
+**Interpretazione.** Sulla finestra fissata dalla cronologia istituzionale il test rifiuta l'assenza di rottura (p 0,009 sotto RW, 0,006 sotto AR); se la finestra è scelta come la più anomala del campione, il p sale a 0,44: la finestra 1993-95 è la più anomala delle 62, ma un cammino casuale ne produce una altrettanto anomala, da qualche parte, in quasi metà dei casi. Il test ha contro l'alternativa graduale una potenza del 38-52%, molto superiore al Wald quasi-GLS (4,5-7,5%) ma ancora modesta. **Risultato in direzione della tesi del paper a finestra nota, nullo a finestra ignota.** La validità del p a finestra nota dipende dal fatto che la finestra sia stata fissata prima di guardare la serie: la cronologia istituzionale lo consente, ma va dichiarato.
+
+**Implicazioni per le conclusioni.** Abstract, §5.5c, §9.2 e Tabella 9.1 (v28b) distinguono tre domande: la discontinuità è osservabile (sì); è statisticamente identificabile (solo in parte: i test a una data non hanno potenza, il test di deriva rifiuta a finestra nota e non a finestra ignota; con 65 osservazioni un cammino casuale con tre innovazioni negative e un cambiamento istituzionale graduale sono quasi indistinguibili — limite di informazione); è attribuibile alle trasformazioni istituzionali del 1992-93 (non con la sola serie aggregata: serve informazione aggiuntiva, p. es. l'esposizione differenziale delle branche alle istituzioni salariali su conti per branca dal 1970, EU KLEMS). La v28b non fornisce evidenza contraria all'interpretazione del 1992; ridimensiona la forza dell'evidenza econometrica addotta a suo sostegno — e, rispetto alla v28, ridimensiona anche la forza dell'evidenza contraria.
+
+**Strade aperte.** (i) Test a transizione graduale con potenza verificata in simulazione prima dell'uso (p. es. Harvey-Leybourne-Taylor 2009; smooth-transition break); (ii) identificazione con esposizione settoriale: quota salari per branca 1970-2017 (EU KLEMS) ed esposizione pre-1992 alla scala mobile / sindacalizzazione, in un disegno a esposizione continua con confronto 1993-95 vs 1985-91. La seconda è probabilmente la più produttiva.

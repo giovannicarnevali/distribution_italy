@@ -1,0 +1,13 @@
+H0: RW con deriva (dimensione)                               0.045
+H1: salto immediato −2σ, RW                                  0.075
+H1: salto immediato −4σ, RW                                  0.340
+H1: caduta −4σ in tre anni (−1,33σ/anno), RW                 0.045
+H1: caduta −5 punti in tre anni con σ(Δω) stimata, RW        0.075
+finestra 1993-95 (narrativa: scala mobile 1992, Ciampi-Giugni 1993): δ=-1.47/anno, t=-7.66, p RW=0.009, p AR=0.006
+finestra 1993-94: δ=-1.29/anno, t=-7.04, p RW=0.054, p AR=0.054
+finestra 1992-95: δ=-1.15/anno, t=-3.67, p RW=0.083, p AR=0.060
+finestra ignota (h=3): max|t|=7.66, p RW=0.440, p AR=0.340
+[deriva] H0: RW con deriva (dimensione)                               0.030
+[deriva] H1: caduta −4σ in tre anni, RW                               0.380
+[deriva] H1: caduta −5 punti in tre anni con σ(Δω) stimata, RW        0.520
+[deriva] H1: salto immediato −4σ, RW                                  0.010

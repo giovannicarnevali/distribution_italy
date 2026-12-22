@@ -1,9 +1,9 @@
 # distribution_italy
 
 **Le lotte di classe in Italia. Fasi del declino italiano 1980–2024**
-Working paper di Giovanni Battista Carnevali. Versione corrente **v28 ROBUST**, 21 dicembre 2026, 111 pagine (base v27 REPLICA, conservata).
+Working paper di Giovanni Battista Carnevali. Versione corrente **v28b POWER**, 22 dicembre 2026, 112 pagine (v28 e v27 conservate).
 
-[Paper PDF](paper/working_paper_v28_ROBUST.pdf) · [Paper Word](paper/working_paper_v28_ROBUST.docx) · [Refereaggio della v27](docs/REFEREE_REPORT_v27_Claude.md) · [Esperimenti v28](docs/proposals/v28/README.md) · [Registro modifiche v28](outputs/v28_20261221/modifiche_v28.csv) · [Guida al refereaggio (v27)](REFEREE_GUIDE.md)
+[Paper PDF](paper/working_paper_v28b_POWER.pdf) · [Paper Word](paper/working_paper_v28b_POWER.docx) · [Refereaggio della v27](docs/REFEREE_REPORT_v27_Claude.md) · [Esperimenti v28](docs/proposals/v28/README.md) · [Registro modifiche v28](outputs/v28_20261221/modifiche_v28.csv) · [Guida al refereaggio (v27)](REFEREE_GUIDE.md)
 
 [Excel con 34 fogli](outputs/v26_20261221/Italia_v27.xlsx) · [Archivio di replica ZIP](outputs/v26_20261221/Replica_Italia_v27.zip) · [Dati e programmi](outputs/v26_20261221/README.md)
 
@@ -23,7 +23,8 @@ docs/
   SMONTAGGIO.md           tabella di smontaggio in 4 paper tematici e piano di revisione a pezzi (30 sedute)
   COLLABORATION.md        protocollo multi-LLM: ruoli, formato delle review, triage
 paper/
-  working_paper_v28_ROBUST.docx / .pdf
+  working_paper_v28b_POWER.docx / .pdf
+  working_paper_v28_ROBUST.docx / .pdf (versione precedente)
   working_paper_v27_REPLICA.docx / .pdf (versione precedente, con pacchetto outputs/v26_20261221)
   working_paper_v24i*, working_paper_v25*, working_paper_v26* (versioni precedenti)
   archive/                          versioni precedenti (v22-v24h)

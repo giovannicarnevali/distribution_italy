@@ -7,6 +7,7 @@ import subprocess, sys, os, shutil, zipfile
 root = Path(__file__).resolve().parents[2]; os.chdir(root)
 a = sys.argv[1:] or ['2000', '1000']
 subprocess.run([sys.executable, '-X', 'utf8', 'scripts/python/v28_econometrics.py', *a], check=True)
+subprocess.run([sys.executable, '-X', 'utf8', 'scripts/python/v28b_power_and_drift.py', '200', '400'], check=True)
 res = Path('outputs/v28_20261221/risultati'); res.mkdir(exist_ok=True)
-for f in Path('data/derived').glob('v28_*'): shutil.copy(f, res / f.name)
+for f in list(Path('data/derived').glob('v28_*')) + list(Path('data/derived').glob('v28b_*')): shutil.copy(f, res / f.name)
 print('Risultati in', res)

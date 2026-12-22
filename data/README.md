@@ -68,3 +68,4 @@ ameco_tfp.csv (fetch_ameco_tfp.py: 14 serie AMECO in un file, input di tfp_ident
 - `v28_period_means_hac.csv` — differenze di medie 1995-2007 vs 1970-79 con errori HAC per le cinque varianti di r.
 - `v28_diff_regressions.csv` — Δ(variante di r) su Δω, HAC, due campioni.
 - `v28_results.txt` — riepilogo leggibile di tutto quanto sopra.
+- `v28b_power_sizecorrected.csv`, `v28b_drift_shift.csv`, `v28b_drift_shift_power.csv`, `v28b_results.txt` — (v28b, `scripts/python/v28b_power_and_drift.py`) potenza size-corrected del test a data nota; test di salto di deriva su finestra nota e ignota con p simulati; sua potenza.
