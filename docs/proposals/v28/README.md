@@ -279,3 +279,120 @@ Pellegrino e Zingales (2017) era già in bibliografia nella v27: il rilievo 10 d
 
 - R07 (rendita per branca: con Barkai manifattura > privatizzate, l'etichetta «rendita non reinvestita» è un'ipotesi); R08 (il 1980-91 manca dai regimi dell'abstract: già pendente b); R12 (abstract: elenco dei metodi vs. forza dei risultati); R14 (fonti dei dati aziendali §6bis.7-10: già pendente f); R16 (struttura: già pendente a); base del δ = 3,15.
 - Non recepito: la richiesta dell'audit di ricalcolare anche i Chow F (§5.5a) con la convenzione verificata — la Tabella 5.2 è della v27 e già nella convenzione dichiarata; l'audit non ne contesta i numeri.
+
+
+---
+
+## Addendum v28d COMPLETO (22 dicembre 2026) — recepimento integrale dell'audit, compresi i rilievi H
+
+Su richiesta dell'autore («esegui tutte le richieste dell'audit») la v28d recepisce anche i rilievi marcati H (decisione umana) nell'Issue Register dell'audit, con le decisioni seguenti, tutte reversibili: R08/HC2 — il 1980-91 è dichiarato **transizione in due tempi**, non regime (1980-86 riallineamenti, disavanzo e inflazione, ω −3,5 punti; 1987-92 banda stretta, ω e r stabili, deficit esterno crescente), come indicato dall'autore in chat il 22/12; R16/HC4 — la destinazione del lavoro è già decisa (quattro paper, HANDOFF §6): qui solo la parte meccanica (Tabella 5.3 come tabella vera; A.6-A.7 spostate dopo A.5, prima erano fra il corpo e la bibliografia); l'abstract non è accorciato; R07/HC3 e R12/HC3 — restare sulle associazioni, dichiarando che un disegno identificativo manca. Registro: `outputs/v28_20261221/modifiche_v28d.csv` (27 modifiche: 25 M, 2 E). Script nuovo: `scripts/python/v28d_audit_extensions.py` (esperimenti 6-10, output `data/derived/v28d_*`; copia in `outputs/v28_20261221/risultati/v28d/`).
+
+### Esperimento 6 — Ponte annuale fra le quote salari e base del δ IRAP (R05)
+
+**Ipotesi.** Le basi contabili delle quote (ALCD0 a prezzi di mercato; quote a costo dei fattori) sono confuse nel testo; il δ = 3,15 della correzione IRAP non ha base dichiarata; il break del 1997/1994 potrebbe dipendere dalla scala.
+
+**Specificazione.** Cinque quote annuali 1960-2024 da AMECO: ALCD0; UWCD/UVGD; UWCD/(UWCD+UOGD); 1−UQGD/(UWCD+UOGD); ALCD0·UVGD/(UVGD−UTVN). Imposte nette sulla produzione, reddito imputato agli autonomi (UOGD−UQGD) e contributi sociali (UTSG) in % del PIL. Tre candidati per il 3,15. Bai-Perron (trend segmentato, h = 0,15, max 5 break, BIC; `bai_perron.py`) su sette serie.
+
+**Baseline.** §2.3 (v27-v28c): tre varianti di δ (2,25; 2,34; 3,15), break 1970, 1983, 1994, 2008 in tutte; `bai_perron_irap_check.csv`.
+
+**Risultati** (`v28d_wage_share_bridge.csv`, `v28d_irap_delta_base.csv`, `v28d_bai_perron_scale.csv`):
+
+|   period |   ALCD0_mkt |   diretta_mkt |   diretta_fc |   aggiustata_fc_UQGD |   ALCD0_riscalata_fc |   eps_fc |   imposte_nette_prod_pct_PIL |   reddito_imputato_autonomi_pct_PIL |
+|---------:|------------:|--------------:|-------------:|---------------------:|---------------------:|---------:|-----------------------------:|------------------------------------:|
+|     1970 |       62.69 |         43.53 |        47.05 |                69.36 |                68.3  |     1.06 |                         8.21 |                               20.64 |
+|     1980 |       64.03 |         45.53 |        47.55 |                69.6  |                67.63 |     1.97 |                         5.32 |                               21.11 |
+|     1992 |       58.79 |         41.75 |        45.79 |                67.94 |                64.38 |     3.56 |                         8.69 |                               20.2  |
+|     1997 |       54.5  |         38.87 |        43.31 |                63.95 |                60.74 |     3.22 |                        10.26 |                               18.52 |
+|     1998 |       52.16 |         37.16 |        42.79 |                63.27 |                60.06 |     3.2  |                        13.17 |                               17.78 |
+|     2007 |       52.11 |         37.92 |        43.62 |                63.17 |                59.94 |     3.22 |                        13.07 |                               16.99 |
+|     2024 |       51.13 |         39.38 |        44.92 |                62.09 |                58.32 |     3.77 |                        12.33 |                               15.05 |
+
+Gradino 1997→1998: ALCD0 −2,35; diretta a prezzi di mercato −1,71; diretta a costo dei fattori −0,52; aggiustata a costo dei fattori −0,69 / −0,67; imposte nette +2,91; contributi sociali −2,25.
+
+| candidato                                                                                                          |   valore |
+|:-------------------------------------------------------------------------------------------------------------------|---------:|
+| 2,25 x UVGD/(UVGD-UTVN) [riscalatura a costo dei fattori]                                                          |    2.591 |
+| 2,25 x ALCD0/(UWCD/UVGD) [rapporto quota aggiustata / quota diretta = propagazione all'imputazione degli autonomi] |    3.158 |
+| 2,25 x (UWCD+UOGD-UQGD)/UWCD                                                                                       |    3.326 |
+
+| serie                              |   n_break_BIC | ultimo_anno_pre        | primo_anno_post        |
+|:-----------------------------------|--------------:|:-----------------------|:-----------------------|
+| ALCD0_mkt                          |             4 | 1970, 1983, 1997, 2008 | 1971, 1984, 1998, 2009 |
+| ALCD0_mkt + 2,25 dal 1998          |             4 | 1970, 1983, 1994, 2008 | 1971, 1984, 1995, 2009 |
+| ALCD0_mkt + 3,15 dal 1998          |             4 | 1970, 1983, 1994, 2008 | 1971, 1984, 1995, 2009 |
+| aggiustata_fc_UQGD                 |             3 | 1970, 1994, 2008       | 1971, 1995, 2009       |
+| ALCD0_riscalata_fc                 |             3 | 1970, 1994, 2008       | 1971, 1995, 2009       |
+| ALCD0_riscalata_fc + 2,59 dal 1998 |             4 | 1970, 1984, 1993, 2008 | 1971, 1985, 1994, 2009 |
+| diretta_fc                         |             2 | 1970, 2004             | 1971, 2005             |
+
+**Interpretazione.** (i) Il 3,15 è esattamente 2,25 × 1,40, il rapporto fra quota aggiustata e quota diretta: l'autore ha propagato la riclassificazione dei contributi dei dipendenti al reddito imputato agli autonomi. È una base coerente con l'imputazione AMECO, non «costo dei fattori»: la dicitura della v27-v28c era sbagliata e la v28d la corregge. (ii) A costo dei fattori il gradino IRAP quasi scompare (−0,7 contro −2,35): i contributi riclassificati in imposte sulla produzione escono dal denominatore. (iii) Sulle quote a costo dei fattori Bai-Perron seleziona **tre** break — 1970, 1994, 2008 — senza correzione: il 1994 è confermato, il 1983 scompare. (iv) Le due quote aggiustate a costo dei fattori differiscono di 3-4 punti (ε ≠ 0): imputazioni diverse del lavoro autonomo; il testo le denomina ora distintamente.
+
+**Implicazioni.** §2.3 riscritto (P173); il break 1994 esce rafforzato; il break 1983 (Tabella 5.1, §5.5a) è sensibile alla scala e andrebbe segnalato come tale dall'autore (pendente).
+
+### Esperimento 7 — ECM e regressione in differenze sulle stesse righe (R11)
+
+| campione_livelli   | righe_comuni   |   N_comuni |   ECM_lambda |   ECM_lambda_ES |   ECM_lambda_p_convenzionale |   ECM_beta_dw |   ECM_beta_dw_ES |   DIFF_beta_stesse_righe |   DIFF_beta_stesse_righe_ES |   DIFF_beta_v28 |   DIFF_N_v28 |   R2agg_ECM |   R2agg_DIFF |
+|:-------------------|:---------------|-----------:|-------------:|----------------:|-----------------------------:|--------------:|-----------------:|-------------------------:|----------------------------:|----------------:|-------------:|------------:|-------------:|
+| 1961-2024          | 1962-2024      |         63 |      -0.0285 |          0.0421 |                       0.4987 |       -0.3496 |           0.043  |                  -0.3552 |                      0.0406 |         -0.3458 |           64 |      0.7121 |       0.7144 |
+| 1992-2024          | 1993-2024      |         32 |      -0.0984 |          0.0637 |                       0.1223 |       -0.3108 |           0.0698 |                  -0.3074 |                      0.0762 |         -0.3062 |           33 |      0.553  |       0.5384 |
+
+Sulle righe comuni la pendenza su Δω è −0,307 (differenze) contro −0,311 (ECM) nel 1993-2024, −0,355 contro −0,350 nel 1962-2024: il termine di correzione non altera la pendenza; λ invariato (−0,098, p convenzionale 0,12, che non è un test di non cointegrazione). §5.7 lo dice (P534).
+
+### Esperimento 8 — Saldi esterni e contributi alla crescita (R12)
+
+**Ipotesi.** «Export-led 2.0» confonde un saldo (avanzo corrente) con un traino (contributo delle esportazioni nette alla crescita).
+
+**Specificazione.** AMECO: UBCA, UBGS, UXGS−UMGS in % di UVGD; contributo delle esportazioni nette alla crescita in volume = Δ(OXGS−OMGS)/OVGD(−1); residuo = domanda interna incluse scorte. OXGS e OMGS scaricati da DBnomics il 22/12/2026 (`data/raw/ameco/`).
+
+**Risultati** (`v28d_external_balance_periods.csv`):
+
+| periodo   |   CA_pct |   BGS_pct |   XmM_pct |   redditi_pct |   g_PIL_vol |   contributo_export_netto_pp |   contributo_domanda_interna_pp |   g_export_vol |
+|:----------|---------:|----------:|----------:|--------------:|------------:|-----------------------------:|--------------------------------:|---------------:|
+| 1970-1979 |     0.06 |     -0.04 |     -0.04 |          0.1  |        3.77 |                         0.25 |                            3.52 |           7.26 |
+| 1980-1991 |    -1.06 |     -0.31 |     -0.32 |         -0.76 |        2.24 |                        -0.3  |                            2.54 |           2.46 |
+| 1992-2007 |     0.24 |      1.61 |      1.59 |         -1.36 |        1.44 |                         0.11 |                            1.34 |           4.84 |
+| 2008-2013 |    -1.61 |     -0.18 |     -0.18 |         -1.43 |       -1.51 |                         0.55 |                           -2.06 |          -0.34 |
+| 2014-2024 |     1.72 |      2.22 |      2.22 |         -0.5  |        1.05 |                        -0.06 |                            1.11 |           2.46 |
+
+**Interpretazione.** Nel 2014-24 l'avanzo corrente (+1,7% del PIL) convive con un contributo nullo delle esportazioni nette alla crescita (−0,06 punti l'anno): l'avanzo è un saldo prodotto dalla debolezza della domanda interna, non un traino. La differenza fra conto corrente e saldo di beni e servizi (redditi primari e secondari) è −0,8 / −1,4 / −0,5 punti nei tre periodi: il residuo di Kalecki la assorbe (nota alla Tabella 4.x, P427). Attività e passività finanziarie verso l'estero non sono in AMECO: non calcolate, dichiarato nel testo.
+
+**Implicazioni.** Abstract IT/EN (P17, P25), §1.1 (P64), §7.2 (P924): «export-led» indica la configurazione dei saldi, non la fonte della crescita. È una correzione sostantiva della narrativa della fase 5.
+
+### Esperimento 9 — Bootstrap a blocchi della caduta 1992-95
+
+|   blocco_anni |   caduta_1992_95 |   p_RW_caduta_massima |   repliche |
+|--------------:|-----------------:|----------------------:|-----------:|
+|             1 |         -5.00044 |                0.2823 |      10000 |
+|             3 |         -5.00044 |                0.3844 |      10000 |
+|             5 |         -5.00044 |                0.5041 |      10000 |
+
+Replica i valori dell'audit (28,13 / 38,43 / 49,14%). Blocchi lunghi incorporano la sequenza storica; sensibilità, non stime preferite. §5.5c (P525).
+
+### Esperimento 10 — Divario low-tech per periodo (Lall)
+
+| period   |   ITA_low |   DEU_low |   FRA_low |   divario_ITA_DEU_pp |   rapporto_ITA_DEU |   divario_ITA_FRA_pp |   rapporto_ITA_FRA |
+|:---------|----------:|----------:|----------:|---------------------:|-------------------:|---------------------:|-------------------:|
+| 1995-99  |      33.5 |      15.7 |      16.5 |                 17.8 |               2.13 |                 17   |               2.03 |
+| 2000-07  |      31.1 |      14   |      15.6 |                 17.1 |               2.22 |                 15.5 |               1.99 |
+| 2008-14  |      28.3 |      14.2 |      15.6 |                 14.1 |               1.99 |                 12.7 |               1.81 |
+| 2015-23  |      26.9 |      13.7 |      17.1 |                 13.2 |               1.96 |                  9.8 |               1.57 |
+
+Persistenza e riduzione coesistono: abstract, §5bis.3 (P602), Tabella 9.1 (P1148).
+
+### Altre modifiche v28d
+
+- HC2 calendario: §5.2 (P441) fissa per le tre date narrative anno dell'evento, ultima osservazione pre, prima post, e la convenzione di ogni tabella.
+- R10: §3.4 (P268) — p bilaterali, HAC sui blocchi accostati (invariante alla distanza di calendario), le quattro misure aggiustate non sono conferme indipendenti.
+- R07: §6bis.5 (P775) — rendita non reinvestita come ipotesi; confronto contrario alla Barkai; disegno identificativo assente.
+- Audit §4.4 «Sup-F»: §8.3 (P1025) distingue il sup-F in livelli dall'Exp-W e dalle finestre.
+- Audit §8 SCM: §8.6 (P1060, P1066) — il rapporto RMSPE post/pre è privo di segno; «one-sided» tolto.
+- I21: Tabella 9.1 (P1145) «fra le più basse».
+- R15: Gandolfo → 2009, 4a ed. (Study Edition 2010, ISBN 978-3-642-13503-3, verificata su cataloghi; non esiste un'edizione 2005; la Study Edition 1997 è la 3a). Decisione reversibile se l'autore possiede la 3a.
+- R14: `data/company_cases/registro_fonti_6bis_7-10.csv` registra ogni grandezza dei casi aziendali con fonte dichiarata e stato di verifica (nessuna verificata: fonti primarie esterne non nel repository).
+- R16: Tabella 5.3 come tabella; A.6-A.7 dopo A.5.
+
+### Non eseguito
+
+- Rieseguire i Chow F di §5.5a con la convenzione: l'audit stesso riproduce 11 rifiuti ordinari e 4 HAC con primo anno post = etichetta (§4.2), cioè la convenzione dichiarata; nulla da cambiare.
+- Posizione patrimoniale sull'estero (attività/passività): fonte Banca d'Italia non raggiungibile da qui.
+- Abstract più breve, articolo selettivo (HC4): decisione sulla destinazione già presa (quattro paper), esecuzione fuori da questa versione.

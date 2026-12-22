@@ -1,4 +1,4 @@
-# v28 ROBUST / v28b POWER / v28c AUDIT — pacchetto di replica (21-22 dicembre 2026)
+# v28 ROBUST / v28b POWER / v28c AUDIT / v28d COMPLETO — pacchetto di replica (21-22 dicembre 2026)
 
 Contenuto:
 - `esegui.py` — rigenera `data/derived/v28_*.csv` con `scripts/python/v28_econometrics.py` (solo Python: numpy, pandas, scipy, statsmodels alle versioni di `../v26_20261221/requirements.txt`; ~20 minuti con 2.000/1.000 repliche) e ne copia una fotografia in `risultati/`.
@@ -22,3 +22,11 @@ Identificazione: `paper/working_paper_v28_ROBUST.docx` e `.pdf`, MD5 in `docs/HA
 - `scripts/python/v28_econometrics.py` ora usa la convenzione di §5.2 (anno candidato = primo anno del nuovo segmento, `CONVENZIONE = 'primo_post'`), inviluppo monotono della funzione mediana e trimming dell'Exp-W ad almeno 10 osservazioni per lato. `esegui.py` rigenera `data/derived/v28_*.csv` con questa convenzione; gli output della v28/v28b (convenzione «ultimo anno pre») restano in `risultati/` come fotografia, quelli della v28c in `risultati/v28c/`.
 - `modifiche_v28c.csv` — registro delle 17 modifiche v28b → v28c: 16 M (convenzione di datazione in abstract, §5.5c, Tabella 5.3, Tabella 9.1; validità condizionale della procedura; §9.2-bis; base di ALCD0 in §2.3 e §4.3; Tabella 3.2bis; §5.7) e 1 E (duplicato bibliografico).
 - DOCX: `scripts/docx/build_v28c.py <cartella v28b decompressa e unita>`. `paper/working_paper_v28c_AUDIT.docx`, MD5 in `docs/HANDOFF.md`. v28b, v28 e v27 conservate in `paper/`.
+
+## v28d COMPLETO (22 dicembre 2026)
+
+- Recepimento integrale dell'audit esterno, compresi i rilievi H con decisioni registrate: addendum v28d in `docs/proposals/v28/README.md`.
+- `scripts/python/v28d_audit_extensions.py [NREP]` — esperimenti 6-10 (ponte fra le quote e δ IRAP, ECM a righe allineate, saldi esterni e contributi alla crescita, bootstrap a blocchi, divario Lall); output `data/derived/v28d_*`, copia in `risultati/v28d/`. Richiede `data/raw/ameco/AMECO_OXGS_ITA.csv` e `AMECO_OMGS_ITA.csv` (aggiunti, DBnomics 22/12/2026).
+- `modifiche_v28d.csv` — registro delle 27 modifiche v28c → v28d: 25 M, 2 E (Gandolfo; spostamento di A.6-A.7).
+- DOCX: `scripts/docx/build_v28d.py <cartella v28c decompressa e unita>`. `paper/working_paper_v28d_COMPLETO.docx`, MD5 in `docs/HANDOFF.md`. v28c, v28b, v28 e v27 conservate in `paper/`.
+- `data/company_cases/registro_fonti_6bis_7-10.csv` — registro delle grandezze dei casi aziendali con fonte dichiarata e stato di verifica (R14).

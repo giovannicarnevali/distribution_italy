@@ -1,0 +1,49 @@
+=== 6. Ponte annuale fra le quote salari (R05); base del delta IRAP; Bai-Perron a costo dei fattori
+        ALCD0_mkt  diretta_mkt  diretta_fc  aggiustata_fc_UQGD  ALCD0_riscalata_fc  eps_fc  imposte_nette_prod_pct_PIL  reddito_imputato_autonomi_pct_PIL  contributi_sociali_PA_pct_PIL  rapporto_aggiustata_diretta
+period                                                                                                                                                                                                               
+1970        62.69        43.53       47.05               69.36               68.30    1.06                        8.21                              20.64                            NaN                         1.44
+1980        64.03        45.53       47.55               69.60               67.63    1.97                        5.32                              21.11                            NaN                         1.41
+1992        58.79        41.75       45.79               67.94               64.38    3.56                        8.69                              20.20                            NaN                         1.41
+1995        53.79        38.41       42.54               62.89               59.57    3.32                        9.71                              18.38                          13.99                         1.40
+1997        54.50        38.87       43.31               63.95               60.73    3.22                       10.26                              18.52                          14.38                         1.40
+1998        52.16        37.16       42.79               63.27               60.06    3.20                       13.17                              17.78                          12.13                         1.40
+2007        52.11        37.92       43.62               63.17               59.94    3.22                       13.07                              16.99                          12.53                         1.37
+2014        52.96        38.87       44.85               65.11               61.10    4.01                       13.32                              17.56                          13.11                         1.36
+2024        51.13        39.38       44.92               62.09               58.32    3.77                       12.33                              15.05                          12.63                         1.30
+Gradino 1997->1998: ALCD0 -2.35 | diretta mkt -1.71 | diretta fc -0.52 | aggiustata fc (UQGD) -0.69 | ALCD0 riscalata fc -0.67 | imposte nette +2.91 | contributi PA -2.25
+                                                                                                         candidato  valore
+                                                         2,25 x UVGD/(UVGD-UTVN) [riscalatura a costo dei fattori]   2.591
+2,25 x ALCD0/(UWCD/UVGD) [rapporto quota aggiustata / quota diretta = propagazione all'imputazione degli autonomi]   3.158
+                                                                                      2,25 x (UWCD+UOGD-UQGD)/UWCD   3.326
+                             serie  n_break_BIC        ultimo_anno_pre        primo_anno_post
+                         ALCD0_mkt            4 1970, 1983, 1997, 2008 1971, 1984, 1998, 2009
+         ALCD0_mkt + 2,25 dal 1998            4 1970, 1983, 1994, 2008 1971, 1984, 1995, 2009
+         ALCD0_mkt + 3,15 dal 1998            4 1970, 1983, 1994, 2008 1971, 1984, 1995, 2009
+                aggiustata_fc_UQGD            3       1970, 1994, 2008       1971, 1995, 2009
+                ALCD0_riscalata_fc            3       1970, 1994, 2008       1971, 1995, 2009
+ALCD0_riscalata_fc + 2,59 dal 1998            4 1970, 1984, 1993, 2008 1971, 1985, 1994, 2009
+                        diretta_fc            2             1970, 2004             1971, 2005
+=== 7. ECM (Engle-Granger, HAC 3) e regressione in differenze sulle STESSE righe
+campione_livelli righe_comuni  N_comuni  ECM_lambda  ECM_lambda_ES  ECM_lambda_p_convenzionale  ECM_beta_dw  ECM_beta_dw_ES  DIFF_beta_stesse_righe  DIFF_beta_stesse_righe_ES  DIFF_beta_v28  DIFF_N_v28  R2agg_ECM  R2agg_DIFF
+       1961-2024    1962-2024        63     -0.0285         0.0421                      0.4987      -0.3496          0.0430                 -0.3552                     0.0406        -0.3458          64     0.7121      0.7144
+       1992-2024    1993-2024        32     -0.0984         0.0637                      0.1223      -0.3108          0.0698                 -0.3074                     0.0762        -0.3062          33     0.5530      0.5384
+=== 8. Conto corrente, saldo beni e servizi, X-M (% PIL) e contributo delle esportazioni nette alla crescita in volume
+  periodo  CA_pct  BGS_pct  XmM_pct  redditi_pct  g_PIL_vol  contributo_export_netto_pp  contributo_domanda_interna_pp  g_export_vol
+1970-1979    0.06    -0.03    -0.04         0.10       3.77                        0.25                           3.53          7.26
+1980-1991   -1.06    -0.31    -0.32        -0.76       2.24                       -0.30                           2.54          2.46
+1992-2007    0.24     1.61     1.59        -1.36       1.45                        0.11                           1.34          4.84
+2008-2013   -1.61    -0.18    -0.18        -1.43      -1.51                        0.55                          -2.06         -0.34
+2014-2024    1.72     2.22     2.22        -0.50       1.05                       -0.06                           1.11          2.46
+Attività e passività finanziarie verso l'estero (posizione patrimoniale lorda) non sono in AMECO: non calcolate.
+=== 9. Bootstrap circolare a blocchi delle differenze prime di omega (10000 repliche): P(max caduta triennale >= 1992-95)
+ blocco_anni  caduta_1992_95  p_RW_caduta_massima  repliche
+           1            -5.0                0.282     10000
+           3            -5.0                0.384     10000
+           5            -5.0                0.504     10000
+=== 10. Quota low-tech dell'export manifatturiero (Lall): divario Italia-Germania e Italia-Francia per periodo
+         ITA_low  DEU_low  FRA_low  divario_ITA_DEU_pp  rapporto_ITA_DEU  divario_ITA_FRA_pp  rapporto_ITA_FRA
+period                                                                                                        
+1995-99     33.5     15.7     16.5                17.8              2.13                17.0              2.03
+2000-07     31.1     14.0     15.6                17.1              2.22                15.5              1.99
+2008-14     28.3     14.2     15.6                14.1              1.99                12.7              1.81
+2015-23     26.9     13.7     17.1                13.2              1.96                 9.8              1.57

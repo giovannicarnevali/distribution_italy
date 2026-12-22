@@ -69,3 +69,15 @@ ameco_tfp.csv (fetch_ameco_tfp.py: 14 serie AMECO in un file, input di tfp_ident
 - `v28_diff_regressions.csv` — Δ(variante di r) su Δω, HAC, due campioni.
 - `v28_results.txt` — riepilogo leggibile di tutto quanto sopra.
 - `v28b_power_sizecorrected.csv`, `v28b_drift_shift.csv`, `v28b_drift_shift_power.csv`, `v28b_results.txt` — (v28b, `scripts/python/v28b_power_and_drift.py`) potenza size-corrected del test a data nota; test di salto di deriva su finestra nota e ignota con p simulati; sua potenza.
+
+### Aggiunti in v28d (`scripts/python/v28d_audit_extensions.py`, 22/12/2026)
+- `v28d_wage_share_bridge.csv` — ponte annuale 1960-2024 fra ALCD0 (prezzi di mercato), quota diretta, quote a costo dei fattori (ALCD0 riscalata; 1−UQGD/(UWCD+UOGD)), imposte nette, reddito imputato agli autonomi, contributi sociali, rapporto aggiustata/diretta.
+- `v28d_irap_delta_base.csv` — tre candidati per la base del δ = 3,15 della correzione IRAP (è 2,25 × rapporto aggiustata/diretta).
+- `v28d_bai_perron_scale.csv` — Bai-Perron (trend segmentato) su sette quote a scala diversa: a costo dei fattori tre break 1970, 1994, 2008.
+- `v28d_ecm_same_rows.csv` — ECM e regressione in differenze sulle stesse righe, due campioni.
+- `v28d_external_balance.csv`, `v28d_external_balance_periods.csv` — conto corrente, saldo beni e servizi, X−M in % del PIL; contributo delle esportazioni nette alla crescita in volume (AMECO OXGS, OMGS, OVGD) e della domanda interna; medie di periodo.
+- `v28d_block_bootstrap_fall.csv` — bootstrap circolare a blocchi (1, 3, 5 anni) della caduta triennale massima di ω.
+- `v28d_lall_gap.csv` — divario low-tech Italia-Germania e Italia-Francia per periodo.
+- `v28d_results.txt` — riepilogo leggibile.
+- `raw/ameco/AMECO_OXGS_ITA.csv`, `AMECO_OMGS_ITA.csv` — esportazioni e importazioni di beni e servizi in volume (prezzi 2015), DBnomics 22/12/2026, troncate al 2024 nello script.
+- `company_cases/registro_fonti_6bis_7-10.csv` — registro delle grandezze dei casi aziendali (§6bis.7-10) con fonte dichiarata e stato di verifica.

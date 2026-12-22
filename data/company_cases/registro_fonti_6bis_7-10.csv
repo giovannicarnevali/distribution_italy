@@ -1,0 +1,18 @@
+sezione,caso,grandezza,valore_nel_testo,periodo,fonte_dichiarata_nel_testo,serie_nel_repo,verifica_v28d
+6bis.7,Telecom Italia,Ricavi (mln euro correnti),29.554 → 16.296 (−44,9%; trend −4,54),2007-2023,Bilanci consolidati Telecom Italia / TIM,no,non verificata: fonte primaria esterna (bilanci) non nel repository
+6bis.7,Telecom Italia,EBITDA (mln euro),11.295 → 5.710 (−49,4%; trend −5,17),2007-2023,Bilanci consolidati Telecom Italia / TIM,no,non verificata
+6bis.7,Telecom Italia,Investimenti industriali (mln euro),5.031 → 3.982 (−20,9%; trend −1,27),2007-2023,Bilanci consolidati Telecom Italia / TIM,no,non verificata
+6bis.7,Telecom Italia,Debito netto rettificato (mln euro),35.873 → 25.656 (−28,5%; trend −2,40),2007-2023,Bilanci consolidati Telecom Italia / TIM,no,non verificata
+6bis.7,Telecom Italia,Debito rettificato / EBITDA,"3,18 → 4,49 (+1,32; trend +0,10; leave-one-out +0,08/+0,11)",2007-2023,derivata dalle righe precedenti,no,non verificata
+6bis.7,Telecom Italia,Investimenti / ricavi (%),"17,02 → 24,44 (+7,41 pp; trend +0,72; +0,67 fino al 2017, −4,42 nel 2015-23)",2007-2023,derivata dalle righe precedenti,no,non verificata
+6bis.7,Telecom Italia,Dividendi pagati (mld euro; % EBITDA cumulato),"6,165 (10,93%) nel 2008-12; 3,005 (3,78%) nel 2013-23",2008-2023,Bilanci consolidati,no,non verificata
+6bis.7,Telecom Italia,Quota accessi fissi a banda larga e ultralarga,"42,1% → 34,4%",dic. 2020 - dic. 2024,AGCOM (Osservatorio sulle comunicazioni),no,non verificata
+6bis.8,Autostrade per l'Italia,Investimenti realizzati / previsti (mln euro),"8.792,03 / 10.643,72 (82,60%; altre concessionarie 52,09%)",2008-2017,"Ministero delle infrastrutture e dei trasporti, relazione 2017, pp. 69-75",no,non verificata
+6bis.8,Autostrade per l'Italia,Tasso di attuazione annuo,"−3,07 punti/anno; 60,83% nel 2017; divario vs altre tratte −3,87 (ES HAC 4,89), +0,17 fino al 2016; vs mediana −4,70 e −2,75",2008-2017,MIT relazione 2017,no,non verificata
+6bis.8,Autostrade per l'Italia,Manutenzione ordinaria (mln euro),"2.810,96 / 2.736,29 (102,73%; altre 101,07%); trend +0,08",2008-2017,MIT relazione 2017,no,non verificata
+6bis.9,Alitalia,Passeggeri negli aeroporti italiani (mln),"25,91 → 21,77 (−16,0%; trend −2,21; −1,58 nel 2015-19)",2011-2019,ENAC dati di traffico annuali,no,non verificata
+6bis.9,Ryanair (confronto),Passeggeri negli aeroporti italiani (mln),"22,11 → 40,53 (+83,3%; trend +8,46)",2011-2019,ENAC,no,non verificata
+6bis.9,Ilva / Taranto,Produzione di acciaio (mln t),"9,261 (2007) → 4,211 (2019) → 1,976 (2024); −78,7%; trend −6,96 (−6,92 senza 2009/2020/2024)",2007-2024,"ARPA Puglia, relazione 2024, p. 46; registro E-PRTR; relazioni AIA",no,non verificata
+6bis.9,Ilva / Taranto,Trend relativo all'indice Eurostat C24,"−6,07 vs UE-27; −5,60 vs Italia",2007-2024,Eurostat sts_inpr_a (C24),no,non verificata (indice Eurostat scaricabile; serie Taranto esterna)
+6bis.10,Telecom e gruppi di confronto,Organico mondiale e capitalizzazione (variazioni),Tabella 6bis.4 (dieci gruppi),2015-2023,CompaniesMarketCap (serie annuali per gruppo),no,non verificata
+6bis.10,Telecom Italia,Organico,65.864 → 47.149; divario vs partecipate −4,64/anno; vs operatori europei −1,02; capitalizzazione −16,44 e −9,35,2015-2023,CompaniesMarketCap / bilanci,no,non verificata
