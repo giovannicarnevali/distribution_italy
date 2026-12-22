@@ -81,3 +81,10 @@ ameco_tfp.csv (fetch_ameco_tfp.py: 14 serie AMECO in un file, input di tfp_ident
 - `v28d_results.txt` — riepilogo leggibile.
 - `raw/ameco/AMECO_OXGS_ITA.csv`, `AMECO_OMGS_ITA.csv` — esportazioni e importazioni di beni e servizi in volume (prezzi 2015), DBnomics 22/12/2026, troncate al 2024 nello script.
 - `company_cases/registro_fonti_6bis_7-10.csv` — registro delle grandezze dei casi aziendali (§6bis.7-10) con fonte dichiarata e stato di verifica.
+
+### Aggiunti in v28f (`scripts/python/v28f_export_dva_wage_curve.py`, 22/12/2026)
+- `raw/oecd_tiva/OECD_TIVA2026_MAINSH_ITA_total.csv` — OCSE TiVA 2026, Italia, totale economia, partner mondo: EXGR_DVA_CTR, EXGR_FVA_CTR, EXGR_DVA_PSH, EXGR_FVA_PSH, 1995-2024 (SDMX `OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.2`).
+- `raw/eurostat/ESTAT_lfsa_etgaed_IT_T_Y15-64_TOTAL.csv`, `ESTAT_lfsa_eegaed_IT_T_Y15-64_TOTAL.csv`, `ESTAT_lfsa_ergan_IT_T_Y15-64.csv` — dipendenti a termine, dipendenti totali (migliaia, 1983-2025) e tasso di occupazione 15-64 (1995-2025), Italia, LFS.
+- `v28f_export_dva_contribution.csv`, `_periods.csv` — contributi lordo, import, netto e in valore aggiunto domestico delle esportazioni alla crescita in volume; medie di periodo.
+- `v28f_wage_curve_precarity.csv` — curva salariale con interazione occupazione × precarietà, quattro specificazioni.
+- `v28f_results.txt` — riepilogo.

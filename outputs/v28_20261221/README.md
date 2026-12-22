@@ -1,4 +1,4 @@
-# v28 ROBUST / v28b POWER / v28c AUDIT / v28d COMPLETO / v28e MOTORE — pacchetto di replica (21-22 dicembre 2026)
+# v28 ROBUST / v28b POWER / v28c AUDIT / v28d COMPLETO / v28e MOTORE / v28f TRASMISSIONE — pacchetto di replica (21-22 dicembre 2026)
 
 Contenuto:
 - `esegui.py` — rigenera `data/derived/v28_*.csv` con `scripts/python/v28_econometrics.py` (solo Python: numpy, pandas, scipy, statsmodels alle versioni di `../v26_20261221/requirements.txt`; ~20 minuti con 2.000/1.000 repliche) e ne copia una fotografia in `risultati/`.
@@ -34,3 +34,8 @@ Identificazione: `paper/working_paper_v28_ROBUST.docx` e `.pdf`, MD5 in `docs/HA
 ## v28e MOTORE (22 dicembre 2026)
 
 - Decisione dell'autore sul R12: «export-led 2.0» come motore del regime senza slancio, con funzione disciplinante sul salario (Kalecki 1943 esteso al lavoro precario). `modifiche_v28e.csv` (5 M, 1 E); `scripts/docx/build_v28e.py <cartella v28d>`. `paper/working_paper_v28e_MOTORE.docx`, MD5 in `docs/HANDOFF.md`. Nessun esperimento nuovo.
+
+## v28f TRASMISSIONE (22 dicembre 2026)
+
+- Esperimenti 11-12 chiesti dal revisore esterno dopo la v28e: `scripts/python/v28f_export_dva_wage_curve.py` (contributo dell'export in valore aggiunto domestico con TiVA 2026; curva salariale con interazione occupazione × precarietà). Dati grezzi nuovi in `data/raw/oecd_tiva/` ed `data/raw/eurostat/` (LFS). Output `data/derived/v28f_*`, copia in `risultati/v28f/`.
+- `modifiche_v28f.csv` (6 M): ritirata «motore senza slancio»; il motore produce metà della crescita ma non la trasmette; disciplina salariale come ipotesi non confermata. `scripts/docx/build_v28f.py <cartella v28e>`. `paper/working_paper_v28f_TRASMISSIONE.docx`, MD5 in `docs/HANDOFF.md`.

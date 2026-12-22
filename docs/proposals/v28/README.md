@@ -403,3 +403,49 @@ Persistenza e riduzione coesistono: abstract, §5bis.3 (P602), Tabella 9.1 (P114
 ## Addendum v28e MOTORE (22 dicembre 2026) — decisione dell'autore sul R12
 
 L'autore non condivide la formulazione v28d «un saldo, non un traino». Lettura adottata (sua): se si comprime la domanda interna, resta solo l'export come motore del regime; la sua funzione è disciplinare il salario (Kalecki 1943, *Political Aspects of Full Employment*, esteso al lavoro precario: occupazione crescente ma precaria + vincolo esterno sostituiscono la disciplina della disoccupazione); è un motore senza slancio, per questo non se ne vede l'effetto di traino. I numeri dell'esperimento 8 restano invariati e nel testo: contributo netto nullo, perché le importazioni seguono le esportazioni e la domanda interna è tenuta bassa. Precisazioni del redattore recepite: il titolo di Kalecki è *Political Aspects*, non «conseguenze economiche»; l'estensione al lavoro precario è attribuita come estensione, non come lettera di Kalecki; «pieno impiego» non è usato per il 2014-24 (disoccupazione dal 12,9% al 6,5%, AMECO ZUTN; massimo storico dell'occupazione solo nel 2022-24). Sei modifiche (5 M, 1 E: voce Kalecki 1943), `outputs/v28_20261221/modifiche_v28e.csv`; nessun esperimento nuovo.
+
+
+---
+
+## Addendum v28f TRASMISSIONE (22 dicembre 2026) — risposta del revisore esterno alla v28e: esperimenti 11 e 12
+
+Il revisore esterno (ChatGPT) ha ricalcolato i contributi lordi (export +0,70, import −0,76 nel 2014-24; nel 2014-19 export +0,86 > crescita 0,83) e ha chiesto (a) il contributo delle esportazioni al netto del loro contenuto importato (X − M_X, tavole input-output o TiVA), (b) una curva salariale con interazione occupazione × precarietà come test dell'ipotesi disciplinante, (c) di non considerare chiuso il R12 né acquisita la formula «motore senza slancio». Script: `scripts/python/v28f_export_dva_wage_curve.py`; dati grezzi nuovi: `data/raw/oecd_tiva/OECD_TIVA2026_MAINSH_ITA_total.csv` (OCSE SDMX, 22/12/2026), `data/raw/eurostat/ESTAT_lfsa_etgaed_IT_*.csv`, `ESTAT_lfsa_eegaed_IT_*.csv`, `ESTAT_lfsa_ergan_IT_*.csv` (API Eurostat, 22/12/2026).
+
+### Esperimento 11 — Contributo delle esportazioni in valore aggiunto domestico
+
+**Ipotesi.** Il contributo nullo delle esportazioni nette nasconde un contributo rilevante della domanda estera al valore aggiunto interno, se le importazioni sono in parte input dell'export.
+
+**Specificazione.** Contributo lordo delle esportazioni (Δ volume × quota nominale t−1) × quota di valore aggiunto domestico nelle esportazioni lorde (TiVA 2026, EXGR_DVA_CTR, totale economia, quota di t−1). Il resto delle importazioni è attribuito alla domanda interna. Baseline: esperimento 8 (contributo netto −0,06).
+
+**Risultati** (`v28f_export_dva_contribution_periods.csv`):
+
+| periodo   |   g_PIL |   export_lordo |   import_ |   export_netto |   quota_VA_dom |   export_VA_domestico |   domanda_interna_netta |   quota_crescita_da_export_VA_dom |
+|:----------|--------:|---------------:|----------:|---------------:|---------------:|----------------------:|------------------------:|----------------------------------:|
+| 1996-2007 |    1.54 |           0.85 |     -1.09 |          -0.24 |           0.82 |                  0.7  |                    0.84 |                              0.45 |
+| 2008-2013 |   -1.51 |          -0.19 |      0.86 |           0.66 |           0.77 |                 -0.13 |                   -1.38 |                              0.09 |
+| 2014-2019 |    0.83 |           0.86 |     -0.85 |           0.01 |           0.78 |                  0.67 |                    0.16 |                              0.81 |
+| 2020-2024 |    1.32 |           0.5  |     -0.65 |          -0.14 |           0.75 |                  0.39 |                    0.93 |                              0.29 |
+| 2014-2024 |    1.05 |           0.7  |     -0.76 |          -0.06 |           0.77 |                  0.54 |                    0.51 |                              0.52 |
+
+**Interpretazione.** La quota di valore aggiunto domestico scende dall'82% (1996-2007) al 77% (2014-24). In valore aggiunto domestico le esportazioni contribuiscono per 0,54 punti su 1,05 nel 2014-24 (52%) e per 0,67 su 0,83 nel 2014-19 (81%). L'ipotesi (b) del revisore è confermata: il motore produce circa metà della poca crescita; ciò che manca è la trasmissione alla domanda interna. **La formula «motore senza slancio» della v28e è ritirata**: lo slancio c'è, la trasmissione no.
+
+**Implicazioni.** Abstract IT/EN, §1.1, §7.2 riscritti (`modifiche_v28f.csv`, P17, P25, P64, P965). La lettura dell'autore (export come motore del regime) ne esce rafforzata sul primo punto.
+
+### Esperimento 12 — Curva salariale con interazione occupazione × precarietà
+
+**Ipotesi** (autore, formalizzata dal revisore). Δln w = α + βv + γP + δ(v·P) + ρΔln π + ε con β > 0, δ < 0: la precarietà attenua la trasmissione dell'occupazione al salario.
+
+**Specificazione.** w = UWCD/NWTD deflazionato con PVGD (AMECO); π = OVGD/NETD; v = 100 − ZUTN (1984-2024, 41 oss.) oppure tasso di occupazione 15-64 Eurostat (1996-2024, 29 oss.); P = dipendenti a termine / dipendenti 15-64 (Eurostat LFS, dal 1983); v e P centrati; HAC(3); con e senza produttività. Baseline: A.3.3 (ω su PREC, segno contrario).
+
+**Risultati** (`v28f_wage_curve_precarity.csv`):
+
+| misura_v   | campione   |   N | spec             |   beta_v |   p_v |   gamma_P |   p_P |   delta_vP |   p_vP |   rho_pi |   R2agg |   dlnw_dv_a_P=7 |   dlnw_dv_a_P=17 |
+|:-----------|:-----------|----:|:-----------------|---------:|------:|----------:|------:|-----------:|-------:|---------:|--------:|----------------:|-----------------:|
+| v_u        | 1984-2024  |  41 | base             |    0.081 | 0.305 |    -0.082 | 0.069 |     -0.006 |  0.828 |  nan     |  -0.039 |           0.103 |            0.044 |
+| v_u        | 1984-2024  |  41 | con produttività |    0.194 | 0.044 |     0.027 | 0.488 |     -0.03  |  0.387 |    0.601 |   0.542 |           0.309 |            0.004 |
+| v_er       | 1996-2024  |  29 | base             |   -0.064 | 0.73  |     0.059 | 0.744 |      0.021 |  0.504 |  nan     |  -0.106 |          -0.189 |            0.024 |
+| v_er       | 1996-2024  |  29 | con produttività |    0.188 | 0.08  |    -0.205 | 0.072 |     -0.019 |  0.585 |    0.702 |   0.595 |           0.298 |            0.109 |
+
+**Interpretazione.** δ è negativo in tre specificazioni su quattro ma mai significativo (p 0,39-0,83); β è positivo e significativo solo con la produttività (0,19, p 0,04 con v = 100 − u). L'effetto marginale dell'occupazione sul salario scende da 0,31 (P = 7) a 0,00 (P = 17) nella specificazione principale, ma l'intervallo è ampio. **Risultato inconcludente**: segno atteso, nessuna significatività; endogeneità e misura (P dal 1983, v e P centrati su 41 osservazioni) non risolte. L'ipotesi disciplinante resta un'ipotesi, dichiarata come tale nel testo.
+
+**Implicazioni.** Abstract e §7.2: «resta un'ipotesi: … segno atteso ma non significativo». Non chiude il R12; chiude però la richiesta (a) del revisore con un risultato positivo per la sua ipotesi 2.

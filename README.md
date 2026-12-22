@@ -1,9 +1,9 @@
 # distribution_italy
 
 **Le lotte di classe in Italia. Fasi del declino italiano 1980–2024**
-Working paper di Giovanni Battista Carnevali. Versione corrente **v28e MOTORE**, 22 dicembre 2026, 118 pagine (v28d, v28c, v28b, v28 e v27 conservate).
+Working paper di Giovanni Battista Carnevali. Versione corrente **v28f TRASMISSIONE**, 22 dicembre 2026, 119 pagine (v28e, v28d, v28c, v28b, v28 e v27 conservate).
 
-[Paper PDF](paper/working_paper_v28e_MOTORE.pdf) · [Paper Word](paper/working_paper_v28e_MOTORE.docx) · [Audit esterno della v28](docs/audits/v28_0154d34/Audit_indipendente_v28.md) · [Refereaggio della v27](docs/REFEREE_REPORT_v27_Claude.md) · [Esperimenti v28](docs/proposals/v28/README.md) · [Registro modifiche v28](outputs/v28_20261221/modifiche_v28.csv) · [Guida al refereaggio (v27)](REFEREE_GUIDE.md)
+[Paper PDF](paper/working_paper_v28f_TRASMISSIONE.pdf) · [Paper Word](paper/working_paper_v28f_TRASMISSIONE.docx) · [Audit esterno della v28](docs/audits/v28_0154d34/Audit_indipendente_v28.md) · [Refereaggio della v27](docs/REFEREE_REPORT_v27_Claude.md) · [Esperimenti v28](docs/proposals/v28/README.md) · [Registro modifiche v28](outputs/v28_20261221/modifiche_v28.csv) · [Guida al refereaggio (v27)](REFEREE_GUIDE.md)
 
 [Excel con 34 fogli](outputs/v26_20261221/Italia_v27.xlsx) · [Archivio di replica ZIP](outputs/v26_20261221/Replica_Italia_v27.zip) · [Dati e programmi](outputs/v26_20261221/README.md)
 
@@ -23,6 +23,7 @@ docs/
   SMONTAGGIO.md           tabella di smontaggio in 4 paper tematici e piano di revisione a pezzi (30 sedute)
   COLLABORATION.md        protocollo multi-LLM: ruoli, formato delle review, triage
 paper/
+  working_paper_v28f_TRASMISSIONE.docx / .pdf
   working_paper_v28e_MOTORE.docx / .pdf
   working_paper_v28d_COMPLETO.docx / .pdf
   working_paper_v28c_AUDIT.docx / .pdf

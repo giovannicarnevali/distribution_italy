@@ -2,6 +2,14 @@
 
 ## 1. Versione corrente
 
+22 dicembre 2026, notte. **v28f TRASMISSIONE**, PDF LibreOffice di 119 pagine. File `paper/working_paper_v28f_TRASMISSIONE.docx` MD5 `0571ebe4befeaccbf3dc5a332e21d7c9`, PDF MD5 `029dd3cbc607e46058d99fe03b2f4623`. Base: v28e MOTORE (conservata). Marcatori: l'abstract italiano contiene «metà della poca crescita»; §1.1 contiene «un motore che produce ma non trasmette»; §7.2 ha la curva salariale con interazione.
+
+Cosa cambia (6 modifiche M, `outputs/v28_20261221/modifiche_v28f.csv`): il revisore esterno ha contestato «motore senza slancio» e chiesto due esperimenti; eseguiti (`scripts/python/v28f_export_dva_wage_curve.py`, esperimenti 11-12, addendum v28f). (1) Con la quota di valore aggiunto domestico nelle esportazioni (OCSE TiVA 2026: 82% nel 1996-2007, 77% nel 2014-24) le esportazioni contribuiscono per 0,54 punti su 1,05 di crescita nel 2014-24 e 0,67 su 0,83 nel 2014-19: **il motore produce metà della crescita; manca la trasmissione alla domanda interna**. «Senza slancio» ritirata; la lettura dell'autore (export come motore del regime) esce rafforzata. (2) Curva salariale Δln w = α + βv + γP + δ(v·P): δ negativo ma mai significativo, β positivo e significativo solo con la produttività: **l'ipotesi disciplinante resta un'ipotesi**, scritta come tale. Dati grezzi nuovi: TiVA e LFS Eurostat (`data/raw/`). **Formula del paper ora: «un motore che produce ma non trasmette»**; non riusare «senza slancio» né «trainata dalle esportazioni».
+
+Pendenti (q)-(u) della v28d aperti; nuovo (v): strumenti o VAR per l'endogeneità della curva salariale, se l'autore vuole insistere sull'ipotesi disciplinante.
+
+## Archivio v28e
+
 22 dicembre 2026, notte. **v28e MOTORE**, commit `1004188`, PDF LibreOffice di 118 pagine. File `paper/working_paper_v28e_MOTORE.docx` MD5 `225b85734d890589fb9e7be558b7db2a`, PDF MD5 `a0f16e2cc8cd5b84b6c738d2c2462806`. Base: v28d COMPLETO (conservata). Marcatori: l'abstract italiano contiene «motore senza slancio»; bibliografia con Kalecki (1943).
 
 Cosa cambia (6 modifiche, 5 M e 1 E, `outputs/v28_20261221/modifiche_v28e.csv`): l'autore ha ribaltato la formulazione v28d del R12 («un saldo, non un traino»). Lettura adottata: con la domanda interna compressa l'export è il motore del regime, ma un motore senza slancio (contributo netto nullo alla crescita, perché le importazioni lo seguono e la domanda interna è tenuta bassa); la sua funzione è disciplinare il salario via vincolo esterno e occupazione crescente ma precaria (Kalecki 1943 esteso al lavoro precario). Abstract IT/EN, §1.1, §7.2; voce Kalecki 1943 aggiunta. **Non scrivere «trainata dalle esportazioni» come fonte della crescita né «un saldo, non un traino»**: la formula del paper è «motore senza slancio». I pendenti (q)-(u) della v28d restano aperti.
