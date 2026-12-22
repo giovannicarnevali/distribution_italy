@@ -2,7 +2,7 @@
 
 ## 1. Versione corrente
 
-22 dicembre 2026, notte. **v28e MOTORE**, PDF LibreOffice di 118 pagine. File `paper/working_paper_v28e_MOTORE.docx` MD5 `225b85734d890589fb9e7be558b7db2a`, PDF MD5 `a0f16e2cc8cd5b84b6c738d2c2462806`. Base: v28d COMPLETO (conservata). Marcatori: l'abstract italiano contiene «motore senza slancio»; bibliografia con Kalecki (1943).
+22 dicembre 2026, notte. **v28e MOTORE**, commit `1004188`, PDF LibreOffice di 118 pagine. File `paper/working_paper_v28e_MOTORE.docx` MD5 `225b85734d890589fb9e7be558b7db2a`, PDF MD5 `a0f16e2cc8cd5b84b6c738d2c2462806`. Base: v28d COMPLETO (conservata). Marcatori: l'abstract italiano contiene «motore senza slancio»; bibliografia con Kalecki (1943).
 
 Cosa cambia (6 modifiche, 5 M e 1 E, `outputs/v28_20261221/modifiche_v28e.csv`): l'autore ha ribaltato la formulazione v28d del R12 («un saldo, non un traino»). Lettura adottata: con la domanda interna compressa l'export è il motore del regime, ma un motore senza slancio (contributo netto nullo alla crescita, perché le importazioni lo seguono e la domanda interna è tenuta bassa); la sua funzione è disciplinare il salario via vincolo esterno e occupazione crescente ma precaria (Kalecki 1943 esteso al lavoro precario). Abstract IT/EN, §1.1, §7.2; voce Kalecki 1943 aggiunta. **Non scrivere «trainata dalle esportazioni» come fonte della crescita né «un saldo, non un traino»**: la formula del paper è «motore senza slancio». I pendenti (q)-(u) della v28d restano aperti.
 
