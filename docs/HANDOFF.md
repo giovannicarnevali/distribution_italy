@@ -8,6 +8,8 @@ Cosa cambia (6 modifiche M, `outputs/v28_20261221/modifiche_v28f.csv`): il revis
 
 Pendenti (q)-(u) della v28d aperti; nuovo (v): strumenti o VAR per l'endogeneità della curva salariale, se l'autore vuole insistere sull'ipotesi disciplinante.
 
+**23 dicembre, E13/E14 (commit a0f43e3 del revisore, valutazione in `docs/proposals/v28/E13_E14/Valutazione_Claude_E13_E14.md`).** E13 (proiezioni locali trimestrali, consumi su domanda dei partner, 2014-19 vs 1996-2013) replicato PASS; esito inconcludente per costruzione (MDE 0,87 contro β 0,35; potenza 20% contro l'azzeramento). Unico segnale: la risposta dell'export italiano alla domanda dei partner scende da 1,14 a 0,62 (p 0,13; 0,06 sul 2014-24). E14 (controllo sintetico su investimenti in abitazioni 2021-23) sconsigliato per questo paper: fuori perimetro, Grecia nel donor pool (indice 237), 2024 probabile riclassificazione N111G/N112G. Paper invariato; quattro decisioni all'autore in §4 della valutazione.
+
 ## Archivio v28e
 
 22 dicembre 2026, notte. **v28e MOTORE**, commit `1004188`, PDF LibreOffice di 118 pagine. File `paper/working_paper_v28e_MOTORE.docx` MD5 `225b85734d890589fb9e7be558b7db2a`, PDF MD5 `a0f16e2cc8cd5b84b6c738d2c2462806`. Base: v28d COMPLETO (conservata). Marcatori: l'abstract italiano contiene «motore senza slancio»; bibliografia con Kalecki (1943).
