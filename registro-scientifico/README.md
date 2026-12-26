@@ -80,3 +80,4 @@ Fase o incarico | GPT | Claude | Documento | Quesito di fase o sintesi pubblica
 1016 | 2 | 2 | Sintesi | ASPI e Atlantia. Lo scarto rispetto agli impegni è già presente nel 2008. Persiste nel 2014–18 e si riduce nel 2017–18. Il segno per il 2013 dipende dalla versione del piano ministeriale. La sequenza non identifica un effetto causale dei trasferimenti.
 1017 | 2 | 2 | Sintesi · Kimi (2 interventi) | Nei periodi osservati cresce la quota manifatturiera degli investimenti lordi. Resta da verificare sui singoli gruppi se le acquisizioni nei servizi protetti abbiano sostituito investimenti domestici e quale ruolo abbiano avuto pressione salariale e privatizzazioni.
 1018 | 2 | 2 | Sintesi · Kimi (2 interventi) | Da esaminare
+1019 | 1 | 1 | Parziale | Senza sintesi
