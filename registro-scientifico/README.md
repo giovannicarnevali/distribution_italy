@@ -81,3 +81,4 @@ Fase o incarico | GPT | Claude | Documento | Quesito di fase o sintesi pubblica
 1017 | 2 | 2 | Sintesi · Kimi (2 interventi) | Nei periodi osservati cresce la quota manifatturiera degli investimenti lordi. Resta da verificare sui singoli gruppi se le acquisizioni nei servizi protetti abbiano sostituito investimenti domestici e quale ruolo abbiano avuto pressione salariale e privatizzazioni.
 1018 | 2 | 2 | Sintesi · Kimi (2 interventi) | Da esaminare
 1019 | 2 | 2 | Sintesi · Kimi (2 interventi) | Da esaminare
+1020 | 2 | 2 | Sintesi · Kimi (2 interventi) | Da esaminare
