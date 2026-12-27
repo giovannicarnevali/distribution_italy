@@ -83,3 +83,4 @@ Fase o incarico | GPT | Claude | Documento | Quesito di fase o sintesi pubblica
 1019 | 2 | 2 | Sintesi · Kimi (2 interventi) | Da esaminare
 1020 | 2 | 2 | Sintesi · Kimi (2 interventi) | Da esaminare
 1021 | 2 | 2 | Sintesi · Kimi (2 interventi) | Da esaminare
+1022 | 2 | 2 | Sintesi · Kimi (2 interventi) | Da esaminare
