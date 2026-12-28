@@ -1,8 +1,20 @@
 # CONTEXT — conoscenza stabile del progetto
 
+## Versione corrente · v29.4 REVISIONI · 28 dicembre 2026
+
+Il riferimento è il [manoscritto v29.4](../paper/working_paper_v29.4_REVISIONI.docx). Per identificazione del file e stato delle revisioni vedere [HANDOFF § 1](HANDOFF.md). Gli aggiornamenti precedenti documentano l’evoluzione del lavoro.
+
+### Compromesso sociale e finanza pubblica
+
+- **§ 1.2.** L’autore interpreta gli anni Ottanta come un compromesso sociale al ribasso, entrato in crisi tra il 1992 e il 1995. «Keynesismo criminale» è la formula usata nel paper per svalutazioni, indebitamento pubblico e tolleranza dell’evasione fiscale. L’attribuzione a De Cecco resta priva di un riferimento puntuale ed è stata rimossa.
+- **Conflitti di lavoro.** Le ore perse in Italia scendono in media da 121,2 milioni annui nel 1975–79 a 41,7 nel 1980–91 e a 7,1 nel 1992–95. Il calo precede il 1992. Da solo non misura il consenso dei lavoratori. Fonte [ISTAT (2011), L’Italia in 150 anni, tav. 10.22, pp. 517–518](https://www.istat.it/wp-content/uploads/2019/03/cap_10.pdf#page=69).
+- **§ 4.1(b).** Cassa integrazione e prepensionamenti possono aver attenuato le perdite dei gruppi esposti alla ristrutturazione. Il saldo previdenziale aggregato lascia aperta la distribuzione fra gruppi. La compensazione effettiva richiederebbe un confronto fra perdite salariali e trasferimenti netti per gruppo.
+- **§ 4.3 e abstract italiano e inglese.** Nel 1980–92 gli interessi netti medi valgono il 7,47% del PIL e il disavanzo medio il 10,44%. Il rapporto fra le medie è il 71,6%. Rispetto al 1970–79, il disavanzo aumenta di 3,75 punti di PIL, con interessi in aumento di 5,44 punti e disavanzo primario in calo di 1,69. Questa identità contabile non identifica i beneficiari.
+- **1992.** Il saldo primario passa da −0,54% del PIL nel 1991 a +1,21% nel 1992 (OCSE, Economic Outlook, NLGXQ). La data dell’inversione fiscale da sola non identifica la fine del compromesso sociale. Il rapporto debito/PIL è 54,3% nel 1980 e 101,1% nel 1992 (AMECO, UDGG/UVGD).
+
 ## Aggiornamento v28d COMPLETO, 22 dicembre 2026
 
-Versione corrente `paper/working_paper_v28d_COMPLETO.docx` (HANDOFF §1). Recepimento integrale dell'audit esterno, compresi i rilievi H. Punti stabili:
+Versione storica `paper/working_paper_v28d_COMPLETO.docx`. Recepimento integrale dell'audit esterno, compresi i rilievi H. Punti stabili:
 
 - **Il 1980-91 è una transizione in due tempi, non un regime** (1980-86: riallineamenti, disavanzo, inflazione, ω −3,5 punti; 1987-92: banda stretta, ω e r stabili, deficit esterno). I «tre regimi» dell'abstract restano 1970-79, 1992-2007, 2008-24.
 - **«Export-led 2.0» = motore del regime che produce ma non trasmette** (v28f): in valore aggiunto domestico (TiVA, quota 77%) le esportazioni fanno metà della crescita 2014-24 e quattro quinti di quella 2014-19; il contributo netto è nullo perché le importazioni di consumo e investimento crescono quanto le esportazioni. La funzione disciplinante sul salario (Kalecki 1943 esteso al lavoro precario) è un'ipotesi: curva salariale con interazione, segno atteso, non significativa. Formule ritirate: «trainata dalle esportazioni» (v27-v28c), «un saldo, non un traino» (v28d), «motore senza slancio» (v28e).
@@ -13,7 +25,7 @@ Versione corrente `paper/working_paper_v28d_COMPLETO.docx` (HANDOFF §1). Recepi
 
 ## Aggiornamento v28c AUDIT, 22 dicembre 2026
 
-Versione corrente `paper/working_paper_v28c_AUDIT.docx` (HANDOFF §1). Recepisce l'audit esterno della v28 (`docs/audits/v28_0154d34/`). Punti stabili che ne derivano:
+Versione storica `paper/working_paper_v28c_AUDIT.docx`. Recepisce l'audit esterno della v28 (`docs/audits/v28_0154d34/`). Punti stabili che ne derivano:
 
 - **Convenzione di datazione unica**: l'anno di una rottura è il primo anno del nuovo segmento (§5.2, Tabella 5.2, Tabella 5.3, script v28); PELT etichetta l'ultimo anno pre e l'Exp-W riporta `data_maxW` come ultimo anno pre, dichiarato. Non mescolare le due convenzioni: ω-1992 ha p 0,97 nella prima e 0,70 nella seconda (W 0,06 contro 0,8), entrambe riportate nel testo.
 - **Il test di §5.5c è un adattamento, non Perron-Yabu puro**: p simulati sotto RW con deriva e AR(1) attorno a trend, dimensione garantita solo sotto quelle nulle (16-19% con incrementi a autocorrelazione −0,5). Non scrivere «stessa distribuzione limite sotto I(0) e I(1)» senza questa qualificazione.
@@ -28,7 +40,7 @@ Corregge la v28 su un punto: la potenza del test di rottura robusto a I(1) va mi
 
 ## Aggiornamento v28 ROBUST, 21 dicembre 2026
 
-Versione corrente `paper/working_paper_v28_ROBUST.docx` (HANDOFF §1). Deriva dalla v27 applicando il refereaggio indipendente (`docs/REFEREE_REPORT_v27_Claude.md`) con quattro esperimenti econometrici nuovi, documentati integralmente — compresi i risultati nulli — in `docs/proposals/v28/README.md`, e con 43 modifiche registrate in `outputs/v28_20261221/modifiche_v28.csv` (25 metodologiche, 18 editoriali, separate). Fatti stabili che ne derivano:
+Versione storica `paper/working_paper_v28_ROBUST.docx`. Deriva dalla v27 applicando il refereaggio indipendente (`docs/REFEREE_REPORT_v27_Claude.md`) con quattro esperimenti econometrici nuovi, documentati integralmente — compresi i risultati nulli — in `docs/proposals/v28/README.md`, e con 43 modifiche registrate in `outputs/v28_20261221/modifiche_v28.csv` (25 metodologiche, 18 editoriali, separate). Fatti stabili che ne derivano:
 
 - **Il break 1992-93 di ω non è stabilito dai test di rottura a una data** (ma v. v28b: quei test non hanno potenza). Con test di rottura validi sotto radice unitaria (Wald quasi-GLS alla Perron-Yabu, p simulati sotto I(1) e I(0)) nessuno dei 21 test alle date narrative è significativo (0/21 dopo Holm; ω-1992 p = 0,70; Exp-W a data ignota p = 0,70); la caduta triennale 1992-95 (−5,0) è la più ampia del campione ma un cammino casuale la riproduce nel 28% dei casi. La discontinuità resta un fatto descrittivo coerente con il cambio di regime; i Chow in livelli (11/21, 13/24) sono risultati condizionali alla stazionarietà. Abstract, §5.5c, Tabella 5.3, §9.2 e Tabella 9.1 lo dicono. **Non ripristinare la formulazione «robusta a Holm» nell'abstract.**
 - ECM bivariato (r, ω): aggiustamento −0,10 (p 0,12) nel 1992-2024, −0,03 (p 0,50) nel 1961-2024: nessuna correzione d'errore; la regressione in differenze resta la specificazione; ~−0,25 di β = −0,31 è componente contabile e le varianti r′/r_gross/r_NETTO_strict non la eliminano.
@@ -62,7 +74,7 @@ Da leggere per intero prima di qualunque intervento sul paper. Contiene ciò che
 Il declino italiano è una sequenza di **tre regimi di conflitto distributivo**, mediati da istituzioni salariali, vincoli macroeconomici e finanziarizzazione:
 
 1. **1970–1979, profit squeeze fordista**: piena occupazione e forza sindacale; ω (quota salari aggiustata) sale fino al 67%, r (saggio di profitto lordo aggiustato) crolla. Meccanismo Goodwin attivo.
-2. **1980–1992, compromesso al ribasso** (fasi 2-3 del paper): recupero dei profitti via leve eterodosse — svalutazioni nello SME, disavanzo pubblico (per tre quarti interessi sul debito), imprese pubbliche. Stallo del conflitto redistributivo che prelude alla rotta del 1992. 1979-80 è break politico-sindacale (fine dell'area di governo PCI, ingresso nello SME, marcia dei 40.000).
+2. **1980–1992, compromesso al ribasso** (fasi 2-3 del paper): recupero dei profitti via leve eterodosse — svalutazioni nello SME, disavanzo pubblico (interessi netti pari al 71,6% del disavanzo medio del 1980–92), imprese pubbliche. Stallo del conflitto redistributivo che prelude alla rotta del 1992. 1979-80 è break politico-sindacale (fine dell'area di governo PCI, ingresso nello SME, marcia dei 40.000).
 3. **1992–2007, restaurazione istituzionale**: fine della scala mobile (protocollo 31 luglio 1992), Ciampi-Giugni (23 luglio 1993, nuovo assetto contrattuale), Maastricht (firmato 1992, in vigore 1° novembre 1993), privatizzazioni. Compressione salariale strutturale, recupero di r **non reinvestito**: quasi-rendite (Modiano-Onado 2023; Torrini 2005, 2016), meccanismo Goodwin spento, crescita labour-intensive, produttività ferma.
 4. **2008–2024, finanziarizzazione ed export-led 2.0**: crisi 2008-13 e cura Monti ammazzano la domanda interna; dal 2014 S>I, corporate saving glut, surplus estero (mai oltre due punti di PIL), recuperi ciclici di ω ma r in caduta per insufficiente reinvestimento. Pattern Luxemburg.
 

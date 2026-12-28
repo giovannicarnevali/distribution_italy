@@ -2,6 +2,23 @@
 
 ## 1. Versione corrente
 
+**28 dicembre 2026 · [v29.4 REVISIONI](../paper/working_paper_v29.4_REVISIONI.docx)**
+
+Il DOCX conserva le revisioni Word. In visualizzazione di stampa sono state rilevate 123 pagine e 30 tabelle. Per confrontare i passaggi usare sezioni e testo, perché la paginazione varia con la visualizzazione delle revisioni. La pubblicazione riguarda il DOCX. I PDF delle versioni precedenti restano documenti storici.
+
+- SHA-256 `1622c7133b816881afd3b57f0c0cf77c6412f1d88831027e3781a90dd6a9e335`
+- MD5 `319fbd284e6f7e094fa73e7383a8ea85`
+
+### Passaggio alla v29.4
+
+- **v29.2, incarichi 1031–1032.** I §§ 1.2, 4.1(b) e 4.3 distinguono riduzione del conflitto, consenso sociale e sostegno pubblico alla redditività. La scomposizione del disavanzo separa saldo primario e interessi.
+- **v29.3, incarico 1033.** Claude e Kimi hanno esaminato separatamente il testo, senza figure né controllo esterno delle serie. Hanno ritenuto recepite le richieste indispensabili del 1032. Entrambi hanno segnalato un residuo disallineamento sul debito e suggerito di completare la bibliografia ISTAT.
+- **v29.4, Fase 57.** Nel confronto con Francia e Spagna il debito italiano è ora riferito esplicitamente al 1992, pari al 101,1% del PIL (AMECO, UDGG/UVGD). La bibliografia include la tavola ISTAT 10.22, citata nel § 1.2. In Word è stata verificata anche una copia temporanea con tutte le revisioni accettate.
+
+Il ciclo di correzioni dell’incarico 1033 è chiuso. L’accettazione delle revisioni resta all’autore. Restano distinti i pendenti storici del § 3 e quelli registrati nelle sezioni v28d e v28f. Per i risultati e i limiti interpretativi vedere [CONTEXT](CONTEXT.md).
+
+## Archivio v28f
+
 22 dicembre 2026, notte. **v28f TRASMISSIONE**, commit `251b095`, PDF LibreOffice di 119 pagine. File `paper/working_paper_v28f_TRASMISSIONE.docx` MD5 `0571ebe4befeaccbf3dc5a332e21d7c9`, PDF MD5 `029dd3cbc607e46058d99fe03b2f4623`. Base: v28e MOTORE (conservata). Marcatori: l'abstract italiano contiene «metà della poca crescita»; §1.1 contiene «un motore che produce ma non trasmette»; §7.2 ha la curva salariale con interazione.
 
 Cosa cambia (6 modifiche M, `outputs/v28_20261221/modifiche_v28f.csv`): il revisore esterno ha contestato «motore senza slancio» e chiesto due esperimenti; eseguiti (`scripts/python/v28f_export_dva_wage_curve.py`, esperimenti 11-12, addendum v28f). (1) Con la quota di valore aggiunto domestico nelle esportazioni (OCSE TiVA 2026: 82% nel 1996-2007, 77% nel 2014-24) le esportazioni contribuiscono per 0,54 punti su 1,05 di crescita nel 2014-24 e 0,67 su 0,83 nel 2014-19: **il motore produce metà della crescita; manca la trasmissione alla domanda interna**. «Senza slancio» ritirata; la lettura dell'autore (export come motore del regime) esce rafforzata. (2) Curva salariale Δln w = α + βv + γP + δ(v·P): δ negativo ma mai significativo, β positivo e significativo solo con la produttività: **l'ipotesi disciplinante resta un'ipotesi**, scritta come tale. Dati grezzi nuovi: TiVA e LFS Eurostat (`data/raw/`). **Formula del paper ora: «un motore che produce ma non trasmette»**; non riusare «senza slancio» né «trainata dalle esportazioni».
@@ -156,7 +173,7 @@ Cartella `C:\Users\an_om\Documents\Claude\files08062026\`: `working_paper_data.c
 ## 5. Prompt di apertura
 
 **Per Claude (nuova chat)**
-> Leggi docs/CONTEXT.md, docs/HANDOFF.md e docs/COLLABORATION.md nel repository distribution_italy. Lavoriamo su `paper/working_paper_v24i_RENDITE.docx` (MD5 1edf5cd9…, 106 pp): verifica di avere questa versione. Pendenti aperti in HANDOFF §3. Oggi: [compito].
+> Leggi docs/CONTEXT.md, docs/HANDOFF.md e docs/COLLABORATION.md. Verifica il DOCX v29.4 e la sua impronta in HANDOFF §1. Usa il testo risultante dalle revisioni senza accettarle nel file. Riprendi soltanto il compito indicato dall’autore.
 
 **Per un reviewer (ChatGPT, Kimi, DeepSeek)**
-> Sei peer reviewer esterno di questo working paper. Leggi prima docs/CONTEXT.md (§7 convenzioni, §8 decisioni chiuse, §9 trappole) e docs/COLLABORATION.md §3 per il formato. Il file è `paper/working_paper_v24i_RENDITE.pdf`, 106 pagine, MD5 del docx 1edf5cd9b37ef97d424beb0bdf3f1536: conferma la versione citando il titolo di §6bis.3 e il quarto risultato dell'abstract. Compito: [es. verificare che le correzioni elencate in HANDOFF §2 siano state applicate e non abbiano introdotto nuove incoerenze; rileggere §4.2, §5.5, §5bis.2, §8.6.1]. Non riscrivere, non riaprire le decisioni chiuse senza argomenti nuovi, segnala ciò che non puoi verificare.
+> Leggi docs/CONTEXT.md e docs/COLLABORATION.md §3. Controlla che il file corrisponda alla v29.4 descritta in HANDOFF §1. Verifica il 71,6% nei due abstract e il riferimento alla tavola ISTAT 10.22 in bibliografia. Distingui la coerenza interna dalla verifica delle fonti. Segnala i limiti della lettura e lascia invariato il manoscritto.
