@@ -95,3 +95,4 @@ Fase o incarico | GPT | Claude | Documento | Quesito di fase o sintesi pubblica
 1031 | 2 | 2 | Sintesi · Kimi (2 interventi) | Da esaminare
 1032 | — | 1 | Parziale · Kimi (1 interventi) | Senza sintesi
 1033 | — | 1 | Parziale · Kimi (1 interventi) | Senza sintesi
+1034 | 2 | 2 | Sintesi · Kimi (2 interventi) | Da esaminare
