@@ -2,12 +2,19 @@
 
 ## 1. Versione corrente
 
-**28 dicembre 2026 · [v29.4 REVISIONI](../paper/working_paper_v29.4_REVISIONI.docx)**
+**28 dicembre 2026 · v29.4 pulita · versione ufficiale di riferimento**
 
-Il DOCX conserva le revisioni Word. In visualizzazione di stampa sono state rilevate 123 pagine e 30 tabelle. Per confrontare i passaggi usare sezioni e testo, perché la paginazione varia con la visualizzazione delle revisioni. La pubblicazione riguarda il DOCX. I PDF delle versioni precedenti restano documenti storici.
+Usare il [Word pulito](../paper/working_paper_v29.4_PULITA.docx) per il testo e il [PDF pulito](../paper/working_paper_v29.4_PULITA.pdf) per la paginazione. I due formati contengono lo stesso manoscritto di 123 pagine con 30 tabelle. Nella copia pulita sono state accettate tutte le 103 revisioni e disattivato il rilevamento delle modifiche.
 
-- SHA-256 `1622c7133b816881afd3b57f0c0cf77c6412f1d88831027e3781a90dd6a9e335`
-- MD5 `319fbd284e6f7e094fa73e7383a8ea85`
+La [copia Word con Track Changes](../paper/working_paper_v29.4_REVISIONI.docx) resta disponibile per la cronologia editoriale. La sua impaginazione può variare in base alla visualizzazione delle revisioni.
+
+### Impronte dei file v29.4
+
+| File | SHA-256 | MD5 |
+|---|---|---|
+| Word pulito | `7f3b407117180866ecf2020069e58b5802a01ad2517b940fd402ff2abd22f108` | `31eba4ea2e03a9f29c1ecb49da88ec27` |
+| PDF pulito | `1a045690e2627449fc09ee057e49bc729a5731558df095b27db6e4aec0550fd0` | `78c00583e881fd6ef8dc1d4c5709dce2` |
+| Word con Track Changes | `1622c7133b816881afd3b57f0c0cf77c6412f1d88831027e3781a90dd6a9e335` | `319fbd284e6f7e094fa73e7383a8ea85` |
 
 ### Passaggio alla v29.4
 
@@ -15,7 +22,7 @@ Il DOCX conserva le revisioni Word. In visualizzazione di stampa sono state rile
 - **v29.3, incarico 1033.** Claude e Kimi hanno esaminato separatamente il testo, senza figure né controllo esterno delle serie. Hanno ritenuto recepite le richieste indispensabili del 1032. Entrambi hanno segnalato un residuo disallineamento sul debito e suggerito di completare la bibliografia ISTAT.
 - **v29.4, Fase 57.** Nel confronto con Francia e Spagna il debito italiano è ora riferito esplicitamente al 1992, pari al 101,1% del PIL (AMECO, UDGG/UVGD). La bibliografia include la tavola ISTAT 10.22, citata nel § 1.2. In Word è stata verificata anche una copia temporanea con tutte le revisioni accettate.
 
-Il ciclo di correzioni dell’incarico 1033 è chiuso. L’accettazione delle revisioni resta all’autore. Restano distinti i pendenti storici del § 3 e quelli registrati nelle sezioni v28d e v28f. Per i risultati e i limiti interpretativi vedere [CONTEXT](CONTEXT.md).
+Il ciclo di correzioni dell’incarico 1033 è chiuso. Restano distinti i pendenti storici del § 3 e quelli registrati nelle sezioni v28d e v28f. Per i risultati e i limiti interpretativi vedere [CONTEXT](CONTEXT.md).
 
 ## Archivio v28f
 
@@ -173,7 +180,7 @@ Cartella `C:\Users\an_om\Documents\Claude\files08062026\`: `working_paper_data.c
 ## 5. Prompt di apertura
 
 **Per Claude (nuova chat)**
-> Leggi docs/CONTEXT.md, docs/HANDOFF.md e docs/COLLABORATION.md. Verifica il DOCX v29.4 e la sua impronta in HANDOFF §1. Usa il testo risultante dalle revisioni senza accettarle nel file. Riprendi soltanto il compito indicato dall’autore.
+> Leggi docs/CONTEXT.md, docs/HANDOFF.md e docs/COLLABORATION.md. Usa la v29.4 pulita in Word o PDF e verifica la relativa impronta in HANDOFF § 1. Consulta la copia con Track Changes solo per ricostruire le modifiche. Riprendi soltanto il compito indicato dall’autore.
 
 **Per un reviewer (ChatGPT, Kimi, DeepSeek)**
-> Leggi docs/CONTEXT.md e docs/COLLABORATION.md §3. Controlla che il file corrisponda alla v29.4 descritta in HANDOFF §1. Verifica il 71,6% nei due abstract e il riferimento alla tavola ISTAT 10.22 in bibliografia. Distingui la coerenza interna dalla verifica delle fonti. Segnala i limiti della lettura e lascia invariato il manoscritto.
+> Leggi docs/CONTEXT.md e docs/COLLABORATION.md §3. Controlla che il file corrisponda alla v29.4 pulita indicata in HANDOFF § 1. Per i numeri di pagina usa il PDF ufficiale. Verifica il 71,6% nei due abstract e il riferimento alla tavola ISTAT 10.22 in bibliografia. Distingui la coerenza interna dalla verifica delle fonti. Segnala i limiti della lettura e lascia invariato il manoscritto.

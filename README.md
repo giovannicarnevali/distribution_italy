@@ -1,13 +1,23 @@
 # distribution_italy
 
 **Le lotte di classe in Italia. Fasi del declino italiano 1980–2024**
-Working paper di Giovanni Battista Carnevali. Versione corrente **v28f TRASMISSIONE**, 22 dicembre 2026, 119 pagine (v28e, v28d, v28c, v28b, v28 e v27 conservate).
+Working paper di Giovanni Battista Carnevali. **Versione ufficiale di riferimento · v29.4 pulita** · 28 dicembre 2026 · 123 pagine.
 
-[Paper PDF](paper/working_paper_v28f_TRASMISSIONE.pdf) · [Paper Word](paper/working_paper_v28f_TRASMISSIONE.docx) · [Audit esterno della v28](docs/audits/v28_0154d34/Audit_indipendente_v28.md) · [Refereaggio della v27](docs/REFEREE_REPORT_v27_Claude.md) · [Esperimenti v28](docs/proposals/v28/README.md) · [Registro modifiche v28](outputs/v28_20261221/modifiche_v28.csv) · [Guida al refereaggio (v27)](REFEREE_GUIDE.md)
+**[Word pulito](paper/working_paper_v29.4_PULITA.docx) · [PDF pulito](paper/working_paper_v29.4_PULITA.pdf)**
+
+Per citare le pagine usa il PDF. Per confrontare le modifiche consulta la [copia Word con Track Changes](paper/working_paper_v29.4_REVISIONI.docx).
+
+[Stato del progetto](docs/HANDOFF.md) · [Contesto scientifico](docs/CONTEXT.md)
+
+### Materiali delle versioni precedenti
+
+[v28f PDF](paper/working_paper_v28f_TRASMISSIONE.pdf) · [v28f Word](paper/working_paper_v28f_TRASMISSIONE.docx) · [Audit esterno della v28](docs/audits/v28_0154d34/Audit_indipendente_v28.md) · [Refereaggio della v27](docs/REFEREE_REPORT_v27_Claude.md) · [Esperimenti v28](docs/proposals/v28/README.md) · [Registro modifiche v28](outputs/v28_20261221/modifiche_v28.csv) · [Guida al refereaggio (v27)](REFEREE_GUIDE.md)
 
 [Excel con 34 fogli](outputs/v26_20261221/Italia_v27.xlsx) · [Archivio di replica ZIP](outputs/v26_20261221/Replica_Italia_v27.zip) · [Dati e programmi](outputs/v26_20261221/README.md)
 
-La cartella `outputs/v26_20261221` mantiene il nome assegnato all’avvio della revisione. Il manoscritto e il pacchetto aggiornati sono identificati dal suffisso v27.
+Il pacchetto di replica della v27 è conservato nella cartella `outputs/v26_20261221`.
+
+### Il lavoro
 
 Lettura econometrica del declino italiano come sequenza di regimi di conflitto distributivo (profit squeeze fordista 1970-79; restaurazione istituzionale post-Maastricht 1992-2007; finanziarizzazione ed export-led 2008-2024), in un quadro Marx-Goodwin-Sylos Labini-Aglietta-Godley-Graziani-Bellofiore. Dati AMECO 1960-2024, Eurostat NACE A64 1995-2024, OCSE EO/MSTI, World Bank. Metodi: PELT, Quandt-Andrews, Chow narrativi HAC + Holm-Bonferroni (condizionali alla stazionarietà), test di rottura robusti a I(0)/I(1) alla Perron-Yabu con p simulati (v28), Bai-Perron (strucchange e replica Python), Synthetic Control (con estensione alla Grecia), cointegrazione/VECM, decomposizione di Kalecki, identità distributiva della TFP (Felipe-McCombie), equazione di produttività di Sylos Labini, composizione tecnologica dell'export (UN Comtrade, tassonomia di Lall).
 
@@ -23,6 +33,9 @@ docs/
   SMONTAGGIO.md           tabella di smontaggio in 4 paper tematici e piano di revisione a pezzi (30 sedute)
   COLLABORATION.md        protocollo multi-LLM: ruoli, formato delle review, triage
 paper/
+  working_paper_v29.4_PULITA.docx / .pdf    versione ufficiale di riferimento
+  working_paper_v29.4_REVISIONI.docx        copia con Track Changes
+  working_paper_v29_REVISIONI.docx e varianti v29.1–v29.3 (archivio)
   working_paper_v28f_TRASMISSIONE.docx / .pdf
   working_paper_v28e_MOTORE.docx / .pdf
   working_paper_v28d_COMPLETO.docx / .pdf
@@ -74,6 +87,6 @@ La verifica riguarda le revisioni empiriche documentate. I file simulati e il Di
 
 ## Convenzioni
 
-- Ogni versione del paper ha suffisso parlante (`v22_TFP_CAMBRIDGE`) e MD5 registrato in `docs/HANDOFF.md`; chi recensisce dichiara quale versione ha letto.
+- Per identificare la versione consultare [HANDOFF § 1](docs/HANDOFF.md). Chi recensisce indica il file e il formato utilizzati.
 - Le decisioni teoriche e di filtro critico sono dell'autore. Gli LLM (Claude, ChatGPT, Kimi, DeepSeek) hanno ruoli definiti in `docs/COLLABORATION.md`.
 - Repository pubblico dal 9/11/2026 per consentire la lettura ai reviewer. Licenza e DOI (Zenodo) da definire alla pubblicazione.

@@ -1,8 +1,10 @@
 # CONTEXT — conoscenza stabile del progetto
 
-## Versione corrente · v29.4 REVISIONI · 28 dicembre 2026
+## Versione ufficiale di riferimento · v29.4 pulita · 28 dicembre 2026
 
-Il riferimento è il [manoscritto v29.4](../paper/working_paper_v29.4_REVISIONI.docx). Per identificazione del file e stato delle revisioni vedere [HANDOFF § 1](HANDOFF.md). Gli aggiornamenti precedenti documentano l’evoluzione del lavoro.
+Il testo di riferimento è disponibile in [Word pulito](../paper/working_paper_v29.4_PULITA.docx) e [PDF pulito](../paper/working_paper_v29.4_PULITA.pdf). Per le citazioni usare la paginazione del PDF. La [copia Word con Track Changes](../paper/working_paper_v29.4_REVISIONI.docx) conserva le modifiche per il confronto tra versioni.
+
+[HANDOFF § 1](HANDOFF.md) riporta le impronte dei tre file e lo stato del lavoro. Gli aggiornamenti precedenti documentano l’evoluzione del progetto.
 
 ### Compromesso sociale e finanza pubblica
 
