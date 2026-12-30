@@ -50,3 +50,14 @@ Una richiesta di revisione lascia il paper immutato. Per un intervento
 tecnico segui il perimetro esplicito dell'autore. Applica modifiche al
 paper solo su richiesta e nel rispetto di `docs/COLLABORATION.md`.
 Commit, push e merge richiedono una richiesta dell'autore.
+
+## Consultazione dell’orchestratore condiviso
+
+La guida del PC si trova in `%USERPROFILE%\Documents\ChatGPT\multiagent-research\Architettura-ricerca\GUIDA.md`. Il motore resta nella cartella `multiagent-research`, separata da questa ricerca. Se la guida è inaccessibile, segnala il limite e continua soltanto con il materiale autorizzato per la sessione.
+
+- Per riprendere il lavoro usa [CONTEXT](docs/CONTEXT.md), [HANDOFF](docs/HANDOFF.md) e [COLLABORATION](docs/COLLABORATION.md). Per una revisione controlla la versione dichiarata nella prima sezione dell’HANDOFF. Le versioni archiviate servono alla ricostruzione storica.
+- Il profilo privato `distribution_italy` ha un proprio contratto e un proprio catalogo. Prima di proporre il confronto verifica la corrispondenza tra versione, fonte autorizzata e pagina del PDF. Ferma il confronto se la corrispondenza è incerta. Un estratto consente conclusioni limitate al testo esaminato.
+- Se l’autore chiede un confronto, presenta prima in chat il quesito comune, il contesto contrattuale, le fonti effettive, i destinatari, i turni e gli eventuali scambi di risposte. Anche una sintesi può rivelare contenuti delle fonti. Attendi conferma sulla proposta corrente prima di creare o avviare un incarico. Se cambia il materiale, rinnova l’anteprima.
+- GPT, Claude e Kimi esprimono il primo giudizio separatamente. Distingui la revisione indipendente dal lavoro redazionale e segnala eventuali contributi precedenti del revisore al testo. Registra accordi e dissensi senza trasformare la sintesi in una decisione dell’autore.
+
+La consultazione è facoltativa. Nessun invio automatico a modelli, Telegram o registri esterni. Lascia invariati il profilo e il motore.
